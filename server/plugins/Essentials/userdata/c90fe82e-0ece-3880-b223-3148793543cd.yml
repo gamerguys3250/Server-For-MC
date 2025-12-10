@@ -1,0 +1,38 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 0:0:0:0:0:0:0:1%0
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1764952092626
+  login: 1764951690598
+money: '0'
+last-account-name: CHICKENJOCKEYaAA
+lastlocation:
+  world: adf4a6ce-e33c-497c-8060-1139c07a8fa2
+  world-name: world
+  x: -160.88229905695442
+  y: 75.17675927506424
+  z: 251.7486755254962
+  yaw: 83.39983367919922
+  pitch: 22.050016403198242
+logoutlocation:
+  world: adf4a6ce-e33c-497c-8060-1139c07a8fa2
+  world-name: world
+  x: -182.69999998807907
+  y: 58.0
+  z: 239.36402275384577
+  yaw: 261.1460876464844
+  pitch: -16.35013771057129

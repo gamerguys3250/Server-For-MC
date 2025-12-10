@@ -1,0 +1,40 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 0:0:0:0:0:0:0:1%0
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1765300894537
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1765303082082
+  login: 1765302742162
+  kits:
+    tools: 1765302393199
+money: '843.75'
+lastlocation:
+  world: adf4a6ce-e33c-497c-8060-1139c07a8fa2
+  world-name: world
+  x: -169.21708179630232
+  y: 75.49908874328612
+  z: 59.44759857257221
+  yaw: -354.1494140625
+  pitch: 39.750003814697266
+last-account-name: Not_Him51
+logoutlocation:
+  world: adf4a6ce-e33c-497c-8060-1139c07a8fa2
+  world-name: world
+  x: -167.81625402752243
+  y: 71.0
+  z: 295.9106636000167
+  yaw: 29.849998474121094
+  pitch: 21.14999771118164

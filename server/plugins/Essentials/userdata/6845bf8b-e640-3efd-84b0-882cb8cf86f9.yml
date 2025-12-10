@@ -1,0 +1,47 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 0:0:0:0:0:0:0:1%0
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1765304671319
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1765370373696
+  login: 1765370321340
+money: '28611.4499999999938805'
+last-account-name: Velquor
+lastlocation:
+  world: adf4a6ce-e33c-497c-8060-1139c07a8fa2
+  world-name: world
+  x: 1025.8898420005555
+  y: 15.0
+  z: -1481.3320389170456
+  yaw: 150.58206176757812
+  pitch: 9.599991798400879
+homes:
+  home:
+    world: adf4a6ce-e33c-497c-8060-1139c07a8fa2
+    world-name: world
+    x: 1035.4408681191505
+    y: 12.0
+    z: -1394.7990282192807
+    yaw: 217.33224487304688
+    pitch: 20.69999122619629
+logoutlocation:
+  world: adf4a6ce-e33c-497c-8060-1139c07a8fa2
+  world-name: world
+  x: -144.97488370245912
+  y: 73.0
+  z: 263.30000001192093
+  yaw: -359.8499755859375
+  pitch: 46.95006561279297

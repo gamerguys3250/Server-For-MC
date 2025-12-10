@@ -1,0 +1,40 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 0:0:0:0:0:0:0:1%0
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1765301206389
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1765301217046
+  login: 1765301085102
+  kits:
+    tools: 1765300737985
+money: '0'
+last-account-name: Leoux
+lastlocation:
+  world: adf4a6ce-e33c-497c-8060-1139c07a8fa2
+  world-name: world
+  x: -148.0
+  y: 74.0
+  z: 256.0
+  yaw: 0.0
+  pitch: 0.0
+logoutlocation:
+  world: adf4a6ce-e33c-497c-8060-1139c07a8fa2
+  world-name: world
+  x: -177.00099130606824
+  y: 78.0
+  z: 271.18121665938617
+  yaw: -209.70034790039062
+  pitch: 15.00010871887207
