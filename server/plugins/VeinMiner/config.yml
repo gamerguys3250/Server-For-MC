@@ -46,13 +46,14 @@ BlockList:
     - DIAMOND_ORE
     - EMERALD_ORE
     - QUARTZ_ORE
+    - MAGMA
   Axe:
     - LOG
     - LOG_2
     - MELON_BLOCK
     - PUMPKIN
     - HUGE_MUSHROOM_1
-    - HUGE_MUSHROOM_2
+    - HUGE_MUSHRstOOM_2
   Shovel:
     - SAND
     - GRAVEL

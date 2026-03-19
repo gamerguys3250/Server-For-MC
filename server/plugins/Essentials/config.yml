@@ -273,13 +273,13 @@ player-commands:
   - clearinventory
   - compass
   - depth
-  - delhome
+  # - delhome
   - getpos
   - geoip.show
   - help
   - helpop
-  - home
-  - home.others
+  #- home
+  #- home.others
   - ignore
   - info
   - itemdb
@@ -299,11 +299,12 @@ player-commands:
   - protect
   - r
   - rules
-  - renamehome
+  #- renamehome
   - realname
   - seen
   - sell
-  - sethome
+  #- sethome.multiple
+  #- sethome.multiple.unlimited
   - setxmpp
   - signs.create.protection
   - signs.create.trade
@@ -783,7 +784,7 @@ world-home-permissions: false
 # Remember, they must have BOTH permission nodes in order to be able to set multiple homes.
 # For more information, visit https://wiki.ess3.net/wiki/Multihome
 sethome-multiple:
-  default: 3
+  default: 5
   vip: 5
   staff: 10
 

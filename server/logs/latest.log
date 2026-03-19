@@ -1,263 +1,322 @@
-[13:20:19] [Server thread/INFO]: Starting minecraft server version 1.12.2
-[13:20:19] [Server thread/INFO]: Loading properties
-[13:20:19] [Server thread/INFO]: Default game type: SURVIVAL
-[13:20:19] [Server thread/INFO]: This server is running Paper version git-Paper-1620 (MC: 1.12.2) (Implementing API version 1.12.2-R0.1-SNAPSHOT)
-[13:20:19] [Server thread/INFO]: Debug logging is disabled
-[13:20:19] [Server thread/INFO]: Server Ping Player Sample Count: 12
-[13:20:19] [Server thread/INFO]: Using 4 threads for Netty based IO
-[13:20:19] [Server thread/INFO]: Generating keypair
-[13:20:19] [Server thread/INFO]: Starting Minecraft server on *:25565
-[13:20:20] [Server thread/INFO]: Using epoll channel type
-[13:20:20] [Server thread/INFO]: Set PluginClassLoader as parallel capable
-[13:20:20] [Server thread/INFO]: [MCCore] Loading MCCore v1.67
-[13:20:20] [Server thread/INFO]: [WorldEdit] Loading WorldEdit v6.1.9;caf0ad9
-[13:20:20] [Server thread/INFO]: [LoginSecurity] Loading LoginSecurity v3.2.0
-[13:20:20] [Server thread/INFO]: [VeinMiner] Loading VeinMiner v1.11.3
-[13:20:20] [Server thread/INFO]: [BountySeekers] Loading BountySeekers v2.0.0
-[13:20:20] [Server thread/INFO]: [CrisTreeCapitator] Loading CrisTreeCapitator v6.4.4
-[13:20:20] [Server thread/INFO]: [OrePlus] Loading OrePlus v1.1.1
-[13:20:20] [Server thread/INFO]: [CS-CoreLib] Loading CS-CoreLib vv1.6
-[13:20:20] [Server thread/INFO]: [Vault] Loading Vault v1.7.3-b131
-[13:20:20] [Server thread/INFO]: [AuctionHouse] Loading AuctionHouse v2.2.4
-[13:20:20] [Server thread/INFO]: [Essentials] Loading Essentials v2.21.2
-[13:20:20] [Server thread/INFO]: [EssentialsChat] Loading EssentialsChat v2.21.2
-[13:20:20] [Server thread/INFO]: [EconomyShopGUI] Loading EconomyShopGUI v6.16.1
-[13:20:20] [Server thread/INFO]: [InvSee++] Loading InvSeePlusPlus v0.30.11
-[13:20:20] [Server thread/INFO]: [EssentialsSpawn] Loading EssentialsSpawn v2.21.2
-[13:20:20] [Server thread/INFO]: [InvSee++_Clear] Loading InvSeePlusPlus_Clear v0.30.11
-[13:20:20] [Server thread/INFO]: [InvSee++_Give] Loading InvSeePlusPlus_Give v0.30.11
-[13:20:20] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
-[13:20:20] [Server thread/INFO]: [OrePlus] Enabling OrePlus v1.1.1
-[13:20:20] [Server thread/INFO]: [Vault] Enabling Vault v1.7.3-b131
-[13:20:20] [Server thread/INFO]: [Vault] [Economy] Essentials Economy found: Waiting
-[13:20:20] [Server thread/INFO]: [Vault] [Permission] SuperPermissions loaded as backup permission system.
-[13:20:20] [Server thread/INFO]: [Vault] Enabled Version 1.7.3-b131
-[13:20:20] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
-[13:20:20] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
-[13:20:20] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
-[13:20:20] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
-[13:20:20] [Server thread/INFO]: **** Beginning UUID conversion, this may take A LONG time ****
-[13:20:20] [Server thread/INFO]: Preparing level "world"
-[13:20:20] [Server thread/INFO]: -------- World Settings For [world] --------
-[13:20:20] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16 / Tiv true
-[13:20:20] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
-[13:20:20] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
-[13:20:20] [Server thread/INFO]: Random Lighting Updates: false
-[13:20:20] [Server thread/INFO]: Structure Info Saving: true
-[13:20:20] [Server thread/INFO]: Mob Spawn Range: 4
-[13:20:20] [Server thread/INFO]: Cactus Growth Modifier: 100%
-[13:20:20] [Server thread/INFO]: Cane Growth Modifier: 100%
-[13:20:20] [Server thread/INFO]: Melon Growth Modifier: 100%
-[13:20:20] [Server thread/INFO]: Mushroom Growth Modifier: 100%
-[13:20:20] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
-[13:20:20] [Server thread/INFO]: Sapling Growth Modifier: 100%
-[13:20:20] [Server thread/INFO]: Wheat Growth Modifier: 100%
-[13:20:20] [Server thread/INFO]: NetherWart Growth Modifier: 100%
-[13:20:20] [Server thread/INFO]: Vine Growth Modifier: 100%
-[13:20:20] [Server thread/INFO]: Cocoa Growth Modifier: 100%
-[13:20:20] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617 Monument: 10387313 Slime: 987234911
-[13:20:20] [Server thread/INFO]: Max TNT Explosions: 100
-[13:20:20] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
-[13:20:20] [Server thread/INFO]: View Distance: 5
-[13:20:20] [Server thread/INFO]: Item Despawn Rate: 6000
-[13:20:20] [Server thread/INFO]: Item Merge Radius: 2.5
-[13:20:20] [Server thread/INFO]: Arrow Despawn Rate: 1200
-[13:20:20] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
-[13:20:20] [Server thread/INFO]: Experience Merge Radius: 3.0
-[13:20:20] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
-[13:20:20] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
-[13:20:21] [Server thread/INFO]: -------- World Settings For [world_nether] --------
-[13:20:21] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16 / Tiv true
-[13:20:21] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
-[13:20:21] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
-[13:20:21] [Server thread/INFO]: Random Lighting Updates: false
-[13:20:21] [Server thread/INFO]: Structure Info Saving: true
-[13:20:21] [Server thread/INFO]: Mob Spawn Range: 4
-[13:20:21] [Server thread/INFO]: Cactus Growth Modifier: 100%
-[13:20:21] [Server thread/INFO]: Cane Growth Modifier: 100%
-[13:20:21] [Server thread/INFO]: Melon Growth Modifier: 100%
-[13:20:21] [Server thread/INFO]: Mushroom Growth Modifier: 100%
-[13:20:21] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
-[13:20:21] [Server thread/INFO]: Sapling Growth Modifier: 100%
-[13:20:21] [Server thread/INFO]: Wheat Growth Modifier: 100%
-[13:20:21] [Server thread/INFO]: NetherWart Growth Modifier: 100%
-[13:20:21] [Server thread/INFO]: Vine Growth Modifier: 100%
-[13:20:21] [Server thread/INFO]: Cocoa Growth Modifier: 100%
-[13:20:21] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617 Monument: 10387313 Slime: 987234911
-[13:20:21] [Server thread/INFO]: Max TNT Explosions: 100
-[13:20:21] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
-[13:20:21] [Server thread/INFO]: View Distance: 5
-[13:20:21] [Server thread/INFO]: Item Despawn Rate: 6000
-[13:20:21] [Server thread/INFO]: Item Merge Radius: 2.5
-[13:20:21] [Server thread/INFO]: Arrow Despawn Rate: 1200
-[13:20:21] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
-[13:20:21] [Server thread/INFO]: Experience Merge Radius: 3.0
-[13:20:21] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
-[13:20:21] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
-[13:20:21] [Server thread/INFO]: -------- World Settings For [world_the_end] --------
-[13:20:21] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16 / Tiv true
-[13:20:21] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
-[13:20:21] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
-[13:20:21] [Server thread/INFO]: Random Lighting Updates: false
-[13:20:21] [Server thread/INFO]: Structure Info Saving: true
-[13:20:21] [Server thread/INFO]: Mob Spawn Range: 4
-[13:20:21] [Server thread/INFO]: Cactus Growth Modifier: 100%
-[13:20:21] [Server thread/INFO]: Cane Growth Modifier: 100%
-[13:20:21] [Server thread/INFO]: Melon Growth Modifier: 100%
-[13:20:21] [Server thread/INFO]: Mushroom Growth Modifier: 100%
-[13:20:21] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
-[13:20:21] [Server thread/INFO]: Sapling Growth Modifier: 100%
-[13:20:21] [Server thread/INFO]: Wheat Growth Modifier: 100%
-[13:20:21] [Server thread/INFO]: NetherWart Growth Modifier: 100%
-[13:20:21] [Server thread/INFO]: Vine Growth Modifier: 100%
-[13:20:21] [Server thread/INFO]: Cocoa Growth Modifier: 100%
-[13:20:21] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617 Monument: 10387313 Slime: 987234911
-[13:20:21] [Server thread/INFO]: Max TNT Explosions: 100
-[13:20:21] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
-[13:20:21] [Server thread/INFO]: View Distance: 5
-[13:20:21] [Server thread/INFO]: Item Despawn Rate: 6000
-[13:20:21] [Server thread/INFO]: Item Merge Radius: 2.5
-[13:20:21] [Server thread/INFO]: Arrow Despawn Rate: 1200
-[13:20:21] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
-[13:20:21] [Server thread/INFO]: Experience Merge Radius: 3.0
-[13:20:21] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
-[13:20:21] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
-[13:20:21] [Server thread/INFO]: Preparing start region for level 0 (Seed: -2375263881377745040)
-[13:20:22] [Server thread/INFO]: Preparing spawn area: 8%
-[13:20:22] [Server thread/INFO]: Preparing start region for level 1 (Seed: -2375263881377745040)
-[13:20:22] [Server thread/INFO]: Preparing start region for level 2 (Seed: -2375263881377745040)
-[13:20:23] [Server thread/INFO]: [MCCore] Enabling MCCore v1.67
-[13:20:23] [Server thread/INFO]: Server version: 11202
-[13:20:23] [Server thread/INFO]: [WorldEdit] Enabling WorldEdit v6.1.9;caf0ad9
-[13:20:23] [Server thread/INFO]: WEPIF: Using the Bukkit Permissions API.
-[13:20:23] [Server thread/INFO]: [WorldEdit] Using com.sk89q.worldedit.bukkit.adapter.impl.Spigot_v1_12_R2 as the Bukkit adapter
-[13:20:23] [Server thread/INFO]: [LoginSecurity] Enabling LoginSecurity v3.2.0
-[13:20:23] [Server thread/INFO]: [LoginSecurity] Loading base translations from "en_us"
-[13:20:23] [Server thread/INFO]: [LoginSecurity] Loading specified translations from "en_us"
-[13:20:24] [Server thread/INFO]: [LoginSecurity] Registering commands...
-[13:20:24] [Server thread/INFO]: [LoginSecurity] Registering listeners...
-[13:20:24] [Server thread/INFO]: [VeinMiner] Enabling VeinMiner v1.11.3
-[13:20:24] [Server thread/INFO]: [VeinMiner] Registering events
-[13:20:24] [Server thread/INFO]: [VeinMiner] Registering commands
-[13:20:24] [Server thread/INFO]: [VeinMiner] Enabling Plugin Metrics
-[13:20:24] [Server thread/INFO]: [VeinMiner] Thank you for enabling Metrics! I greatly appreciate the use of plugin statistics
-[13:20:24] [Server thread/INFO]: [VeinMiner] Loading configuration options to local memory
-[13:20:24] [Server thread/INFO]: [VeinMiner] Unknown world found... "WorldName". Ignoring...
-[13:20:24] [Server thread/INFO]: [BountySeekers] Enabling BountySeekers v2.0.0
-[13:20:24] [Server thread/INFO]: Enabled BountySeekers v2.0.0
-[13:20:24] [Server thread/INFO]: Placeholder API not found - Skipping hook.
-[13:20:24] [Server thread/INFO]: [CrisTreeCapitator] Enabling CrisTreeCapitator v6.4.4
-[13:20:24] [Server thread/INFO]: [CrisTreeCapitator] WorldGuard not found. Maybe WorldGuard or this plugin are not up to date?
-[13:20:24] [Server thread/WARN]: [CrisTreeCapitator] Material "OAK_LOG" in extra_logs.json could not be recognized as any in-game Material.
-[13:20:24] [Server thread/WARN]: [CrisTreeCapitator] Material "OAK_LOG" in extra_logs.json could not be recognized as any in-game Material.
-[13:20:24] [Server thread/WARN]: [CrisTreeCapitator] Material "OAK_LOG" in extra_logs.json could not be recognized as any in-game Material.
-[13:20:24] [Server thread/WARN]: [CrisTreeCapitator] Material "OAK_LOG" in extra_logs.json could not be recognized as any in-game Material.
-[13:20:24] [Server thread/INFO]: [CrisTreeCapitator] Logs from JSON: [null, null, null, null]
-[13:20:24] [Server thread/WARN]: [CrisTreeCapitator] Material "OAK_LEAVES" in extra_leaves.json could not be recognized as any in-game Material.
-[13:20:24] [Server thread/WARN]: [CrisTreeCapitator] Material "OAK_LEAVES" in extra_leaves.json could not be recognized as any in-game Material.
-[13:20:24] [Server thread/WARN]: [CrisTreeCapitator] Material "OAK_LEAVES" in extra_leaves.json could not be recognized as any in-game Material.
-[13:20:24] [Server thread/WARN]: [CrisTreeCapitator] Material "OAK_LEAVES" in extra_leaves.json could not be recognized as any in-game Material.
-[13:20:24] [Server thread/INFO]: [CrisTreeCapitator] Leaves from JSON: [null, null, null, null]
-[13:20:24] [Server thread/INFO]: [CrisTreeCapitator] Enabled
-[13:20:24] [Server thread/INFO]: [CS-CoreLib] Enabling CS-CoreLib vv1.6
-[13:20:24] [Server thread/INFO]: [AuctionHouse] Enabling AuctionHouse v2.2.4
-[13:20:24] [Server thread/INFO]: [AuctionHouse] Found locale file en_us.json
-[13:20:24] [Server thread/WARN]: [AuctionHouse] [1;33mA backup of the database has been saved with .backup extension.[0m
-[13:20:24] [Server thread/INFO]: [AuctionHouse] Using NMS version v1_12_R1
-[13:20:24] [Server thread/INFO]: [AuctionHouse] Using en_us locale
-[13:20:24] [Thread-5/WARN]: java.io.FileNotFoundException: https://papermc.io/ci/job/Paper/lastSuccessfulBuild/buildNumber
-[13:20:24] [Server thread/INFO]: [AuctionHouse] Loaded 1 listing
-[13:20:24] [Thread-5/WARN]: 	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream0(Unknown Source)
-[13:20:24] [Thread-5/WARN]: 	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream(Unknown Source)
-[13:20:24] [Thread-5/WARN]: 	at java.base/sun.net.www.protocol.https.HttpsURLConnectionImpl.getInputStream(Unknown Source)
-[13:20:24] [Thread-5/WARN]: 	at java.base/java.net.URL.openStream(Unknown Source)
-[13:20:24] [Thread-5/WARN]: 	at com.google.common.io.Resources$UrlByteSource.openStream(Resources.java:72)
-[13:20:24] [Thread-5/WARN]: 	at com.google.common.io.ByteSource$AsCharSource.openStream(ByteSource.java:456)
-[13:20:24] [Thread-5/WARN]: 	at com.google.common.io.CharSource.openBufferedStream(CharSource.java:107)
-[13:20:24] [Thread-5/WARN]: 	at org.bukkit.command.defaults.VersionCommand.getFromJenkins(VersionCommand.java:293)
-[13:20:24] [Thread-5/WARN]: 	at org.bukkit.command.defaults.VersionCommand.getDistance(VersionCommand.java:266)
-[13:20:24] [Thread-5/WARN]: 	at org.bukkit.command.defaults.VersionCommand.obtainVersion(VersionCommand.java:214)
-[13:20:24] [Thread-5/WARN]: 	at org.bukkit.command.defaults.VersionCommand.access$000(VersionCommand.java:37)
-[13:20:24] [Thread-5/WARN]: 	at org.bukkit.command.defaults.VersionCommand$1.run(VersionCommand.java:199)
-[13:20:24] [Thread-5/WARN]: 	at java.base/java.lang.Thread.run(Unknown Source)
-[13:20:24] [Server thread/INFO]: [Essentials] Enabling Essentials v2.21.2
-[13:20:24] [Server thread/INFO]: [Essentials] Attempting to convert old kits in config.yml to new kits.yml
-[13:20:24] [Server thread/INFO]: [Essentials] No kits found to migrate.
-[13:20:24] [Server thread/INFO]: [Essentials] Selected Reflection Server State Provider as the provider for ServerStateProvider
-[13:20:24] [Server thread/INFO]: [Essentials] Selected Legacy Biome Name Provider as the provider for BiomeNameProvider
-[13:20:24] [Server thread/INFO]: [Essentials] Selected Fixed Height World Info Provider as the provider for WorldInfoProvider
-[13:20:24] [Server thread/INFO]: [Essentials] No provider found for ContainerProvider, but it is nullable
-[13:20:24] [Server thread/INFO]: [Essentials] Selected 1.12.2+ Player Locale Provider as the provider for PlayerLocaleProvider
-[13:20:24] [Server thread/INFO]: [Essentials] Selected 1.12+ Spawner Block Provider as the provider for SpawnerBlockProvider
-[13:20:24] [Server thread/INFO]: [Essentials] Selected 1.11+ Item Unbreakable Provider as the provider for ItemUnbreakableProvider
-[13:20:24] [Server thread/INFO]: [Essentials] Selected Legacy Damage Event Provider as the provider for DamageEventProvider
-[13:20:24] [Server thread/INFO]: [Essentials] No provider found for BiomeKeyProvider, but it is nullable
-[13:20:24] [Server thread/INFO]: [Essentials] Selected Reflection Formatted Command Alias Provider as the provider for FormattedCommandAliasProvider
-[13:20:24] [Server thread/INFO]: [Essentials] No provider found for SerializationProvider, but it is nullable
-[13:20:24] [Server thread/INFO]: [Essentials] Selected 1.9-1.20.4 Potion Meta Provider as the provider for PotionMetaProvider
-[13:20:24] [Server thread/INFO]: [Essentials] Selected Reflection Sync Commands Provider as the provider for SyncCommandsProvider
-[13:20:24] [Server thread/INFO]: [Essentials] Selected Paper Known Commands Provider as the provider for KnownCommandsProvider
-[13:20:24] [Server thread/INFO]: [Essentials] Selected Reflection Online Mode Provider as the provider for OnlineModeProvider
-[13:20:24] [Server thread/INFO]: [Essentials] Selected Reflection Persistent Data Container Provider as the provider for PersistentDataProvider
-[13:20:24] [Server thread/INFO]: [Essentials] No provider found for MaterialTagProvider, but it is nullable
-[13:20:24] [Server thread/INFO]: [Essentials] No provider found for SignDataProvider, but it is nullable
-[13:20:24] [Server thread/INFO]: [Essentials] Selected 1.9-1.12.2 Spawn Egg Provider as the provider for SpawnEggProvider
-[13:20:24] [Server thread/INFO]: [Essentials] Selected 1.8.3+ Spawner Item Provider as the provider for SpawnerItemProvider
-[13:20:24] [Server thread/INFO]: [Essentials] Selected Legacy Banner Meta Provider as the provider for BannerDataProvider
-[13:20:24] [Server thread/INFO]: [Essentials] No provider found for TickCountProvider, but it is nullable
-[13:20:24] [Server thread/INFO]: [Essentials] Selected Legacy InventoryView Abstract Class ABI Provider as the provider for InventoryViewProvider
-[13:20:25] [Server thread/INFO]: [Essentials] Loaded 853 items from items.csv.
-[13:20:25] [Server thread/INFO]: [Essentials] Using locale en
-[13:20:25] [Server thread/INFO]: [Essentials] ServerListPingEvent: Spigot iterator API
-[13:20:25] [Server thread/INFO]: [Essentials] Starting Metrics. Opt-out using the global bStats config.
-[13:20:25] [Server thread/INFO]: [Vault] [Economy] Essentials Economy hooked.
-[13:20:25] [Server thread/INFO]: [Essentials] Using config file enhanced permissions.
-[13:20:25] [Server thread/INFO]: [Essentials] Permissions listed in as player-commands will be given to all users.
-[13:20:25] [Server thread/INFO]: [EssentialsChat] Enabling EssentialsChat v2.21.2
-[13:20:25] [Server thread/INFO]: [EssentialsChat] Starting Metrics. Opt-out using the global bStats config.
-[13:20:25] [Server thread/INFO]: [EconomyShopGUI] Enabling EconomyShopGUI v6.16.1
-[13:20:25] [Server thread/INFO]: [EconomyShopGUI] [INFO]: Initializing bukkit meta...
-[13:20:25] [Server thread/INFO]: [EconomyShopGUI] [INFO]: Using lang-en.yml as language file
-[13:20:26] [Server thread/INFO]: [EconomyShopGUI] [INFO]: Completed loading 16 section configs from /sections/
-[13:20:26] [Server thread/INFO]: [EconomyShopGUI] [INFO]: Completed loading 16 shop configs from /shops/
-[13:20:26] [Server thread/INFO]: [EconomyShopGUI] [INFO]: Updating Shop settings...
-[13:20:26] [Server thread/INFO]: [EconomyShopGUI] [INFO]: Successfully hooked into Vault and using EssentialsX Economy as economy provider
-[13:20:26] [Server thread/INFO]: [EconomyShopGUI] [INFO]: Completed loading 1 economy provider(s) for all 14 shop sections.
-[13:20:26] [Server thread/INFO]: [EconomyShopGUI] [INFO]: Using minecraft version 1.12.2...
-[13:20:26] [Server thread/INFO]: [EconomyShopGUI] [INFO]: Spawner provider set to AUTO in config
-[13:20:26] [Server thread/INFO]: [EconomyShopGUI] [INFO]: Automatically searching for compatible spawner provider....
-[13:20:26] [Server thread/INFO]: [EconomyShopGUI] [INFO]: Failed to automatically find compatible spawner provider, using default...
-[13:20:26] [Server thread/INFO]: [EconomyShopGUI] [DEBUG]: This item material is not supported in this minecraft version.
-[13:20:26] [Server thread/INFO]: [EconomyShopGUI] [WARN]: Item path in config.yml: spawner-break-tools.3
-[13:20:26] [Server thread/INFO]: [EconomyShopGUI] [INFO]: Debug mode is enabled.
-[13:20:26] [Server thread/INFO]: [EconomyShopGUI] [INFO]: Loading all items...
-[13:20:26] [Server thread/INFO]: [EconomyShopGUI] [INFO]: Initialized - Took 1032ms to complete
-[13:20:26] [ESGUI_UTIL_THREAD #0/INFO]: [EconomyShopGUI] [INFO]: There is an update available for EconomyShopGUI, you are running v6.16.1 but found v6.16.2.
-[13:20:26] [ESGUI_UTIL_THREAD #0/INFO]: [EconomyShopGUI] [INFO]: Download at: https://www.spigotmc.org/resources/economyshopgui.69927/
-[13:20:26] [Server thread/INFO]: [InvSee++] Enabling InvSeePlusPlus v0.30.11
-[13:20:26] [Server thread/INFO]: [InvSee++] Detected server software: CraftBukkit version 1.12.2
-[13:20:26] [Server thread/INFO]: [EssentialsSpawn] Enabling EssentialsSpawn v2.21.2
-[13:20:26] [Server thread/INFO]: [EssentialsSpawn] Starting Metrics. Opt-out using the global bStats config.
-[13:20:26] [Server thread/INFO]: [InvSee++_Clear] Enabling InvSeePlusPlus_Clear v0.30.11
-[13:20:26] [Server thread/INFO]: [InvSee++_Give] Enabling InvSeePlusPlus_Give v0.30.11
-[13:20:27] [Server thread/INFO]: Done (6.787s)! For help, type "help" or "?"
-[13:20:27] [Server thread/INFO]: Timings Reset
-[13:20:27] [Server thread/INFO]: [AuctionHouse] Registered Service Provider Essentials for Vault's Economy API
-[13:20:27] [Server thread/WARN]: [AuctionHouse] [1;33mWarning! No plugin supporting Vault's Chat API was found![0m
-[13:20:27] [Server thread/WARN]: [AuctionHouse] [1;33mMeta-based auction limits are disabled.[0m
-[13:20:27] [Server thread/INFO]: [Essentials] Essentials found a compatible payment resolution method: Vault Compatibility Layer (v1.7.3-b131)!
-[13:20:27] [Craft Scheduler Thread - 2/INFO]: [Essentials] Fetching version information...
-[13:20:27] [Craft Scheduler Thread - 1/INFO]: [Vault] Checking for Updates ... 
-[13:20:27] [Craft Scheduler Thread - 1/INFO]: [Vault] No new version available
-[13:20:32] [User Authenticator #1/INFO]: UUID of player SERVER is 0f7e8c6d-7459-3415-9b73-d2aefadb3cf0
-[13:20:32] [Server thread/INFO]: SERVER[/0:0:0:0:0:0:0:1%0:49498] logged in with entity id 60 at ([world]-143.75051215222612, 74.0, 236.00012753676413)
-[13:20:56] [Server thread/INFO]: SERVER issued server command: /gamemode c
-[13:22:00] [Server thread/INFO]: SERVER issued server command: /sethome
-[13:22:03] [Server thread/INFO]: SERVER issued server command: /home
-[13:22:09] [Server thread/INFO]: SERVER issued server command: /gamemode s
-[13:22:10] [Server thread/INFO]: SERVER issued server command: /home
-[13:22:22] [Server thread/INFO]: SERVER issued server command: /up 100
-[13:22:36] [Server thread/ERROR]: Could not pass event BlockBreakEvent to CrisTreeCapitator v6.4.4
+[19:34:26] [Server thread/INFO]: Starting minecraft server version 1.12.2
+[19:34:26] [Server thread/INFO]: Loading properties
+[19:34:26] [Server thread/INFO]: Default game type: SURVIVAL
+[19:34:26] [Server thread/INFO]: This server is running Paper version git-Paper-1620 (MC: 1.12.2) (Implementing API version 1.12.2-R0.1-SNAPSHOT)
+[19:34:26] [Server thread/INFO]: Debug logging is disabled
+[19:34:26] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[19:34:26] [Server thread/INFO]: Using 4 threads for Netty based IO
+[19:34:26] [Server thread/INFO]: Generating keypair
+[19:34:26] [Server thread/INFO]: Starting Minecraft server on *:25565
+[19:34:26] [Server thread/INFO]: Using epoll channel type
+[19:34:26] [Server thread/INFO]: Set PluginClassLoader as parallel capable
+[19:34:27] [Server thread/INFO]: [MCCore] Loading MCCore v1.67
+[19:34:27] [Server thread/INFO]: [WorldEdit] Loading WorldEdit v6.1.9;caf0ad9
+[19:34:27] [Server thread/INFO]: [LoginSecurity] Loading LoginSecurity v3.2.0
+[19:34:27] [Server thread/INFO]: [VeinMiner] Loading VeinMiner v1.11.3
+[19:34:27] [Server thread/INFO]: [CrisTreeCapitator] Loading CrisTreeCapitator v6.4.4
+[19:34:27] [Server thread/INFO]: [OrePlus] Loading OrePlus v1.1.1
+[19:34:27] [Server thread/INFO]: [CS-CoreLib] Loading CS-CoreLib vv1.6
+[19:34:27] [Server thread/INFO]: [Vault] Loading Vault v1.7.3-b131
+[19:34:27] [Server thread/INFO]: [UltimateHomes] Loading UltimateHomes v3.1
+[19:34:27] [Server thread/INFO]: [Essentials] Loading Essentials v2.21.2
+[19:34:27] [Server thread/INFO]: [EssentialsChat] Loading EssentialsChat v2.21.2
+[19:34:27] [Server thread/INFO]: [InvSee++] Loading InvSeePlusPlus v0.30.11
+[19:34:27] [Server thread/INFO]: [EssentialsSpawn] Loading EssentialsSpawn v2.21.2
+[19:34:27] [Server thread/INFO]: [InvSee++_Clear] Loading InvSeePlusPlus_Clear v0.30.11
+[19:34:27] [Server thread/INFO]: [InvSee++_Give] Loading InvSeePlusPlus_Give v0.30.11
+[19:34:27] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[19:34:27] [Server thread/INFO]: [OrePlus] Enabling OrePlus v1.1.1
+[19:34:27] [Server thread/INFO]: [Vault] Enabling Vault v1.7.3-b131
+[19:34:27] [Server thread/INFO]: [Vault] [Economy] Essentials Economy found: Waiting
+[19:34:27] [Server thread/INFO]: [Vault] [Permission] SuperPermissions loaded as backup permission system.
+[19:34:27] [Server thread/INFO]: [Vault] Enabled Version 1.7.3-b131
+[19:34:27] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[19:34:27] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[19:34:27] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[19:34:27] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[19:34:27] [Server thread/INFO]: **** Beginning UUID conversion, this may take A LONG time ****
+[19:34:27] [Server thread/INFO]: Preparing level "world"
+[19:34:27] [Server thread/INFO]: -------- World Settings For [world] --------
+[19:34:27] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[19:34:27] [Server thread/INFO]: Cane Growth Modifier: 100%
+[19:34:27] [Server thread/INFO]: Melon Growth Modifier: 100%
+[19:34:27] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[19:34:27] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[19:34:27] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[19:34:27] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[19:34:27] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[19:34:27] [Server thread/INFO]: Vine Growth Modifier: 100%
+[19:34:27] [Server thread/INFO]: Cocoa Growth Modifier: 100%
+[19:34:27] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16 / Tiv true
+[19:34:27] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[19:34:27] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
+[19:34:27] [Server thread/INFO]: Mob Spawn Range: 4
+[19:34:27] [Server thread/INFO]: Random Lighting Updates: false
+[19:34:27] [Server thread/INFO]: Structure Info Saving: true
+[19:34:27] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617 Monument: 10387313 Slime: 987234911
+[19:34:27] [Server thread/INFO]: Max TNT Explosions: 100
+[19:34:27] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[19:34:27] [Server thread/INFO]: Item Despawn Rate: 6000
+[19:34:27] [Server thread/INFO]: Item Merge Radius: 2.5
+[19:34:27] [Server thread/INFO]: View Distance: 5
+[19:34:27] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[19:34:27] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[19:34:27] [Server thread/INFO]: Experience Merge Radius: 3.0
+[19:34:27] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[19:34:27] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[19:34:27] [Server thread/INFO]: -------- World Settings For [world_nether] --------
+[19:34:27] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[19:34:27] [Server thread/INFO]: Cane Growth Modifier: 100%
+[19:34:27] [Server thread/INFO]: Melon Growth Modifier: 100%
+[19:34:27] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[19:34:27] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[19:34:27] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[19:34:27] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[19:34:27] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[19:34:27] [Server thread/INFO]: Vine Growth Modifier: 100%
+[19:34:27] [Server thread/INFO]: Cocoa Growth Modifier: 100%
+[19:34:27] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16 / Tiv true
+[19:34:27] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[19:34:27] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
+[19:34:27] [Server thread/INFO]: Mob Spawn Range: 4
+[19:34:27] [Server thread/INFO]: Random Lighting Updates: false
+[19:34:27] [Server thread/INFO]: Structure Info Saving: true
+[19:34:27] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617 Monument: 10387313 Slime: 987234911
+[19:34:27] [Server thread/INFO]: Max TNT Explosions: 100
+[19:34:27] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[19:34:27] [Server thread/INFO]: Item Despawn Rate: 6000
+[19:34:27] [Server thread/INFO]: Item Merge Radius: 2.5
+[19:34:27] [Server thread/INFO]: View Distance: 5
+[19:34:27] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[19:34:27] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[19:34:27] [Server thread/INFO]: Experience Merge Radius: 3.0
+[19:34:27] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[19:34:27] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[19:34:27] [Server thread/INFO]: -------- World Settings For [world_the_end] --------
+[19:34:27] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[19:34:27] [Server thread/INFO]: Cane Growth Modifier: 100%
+[19:34:27] [Server thread/INFO]: Melon Growth Modifier: 100%
+[19:34:27] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[19:34:27] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[19:34:27] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[19:34:27] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[19:34:27] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[19:34:27] [Server thread/INFO]: Vine Growth Modifier: 100%
+[19:34:27] [Server thread/INFO]: Cocoa Growth Modifier: 100%
+[19:34:27] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16 / Tiv true
+[19:34:27] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[19:34:27] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
+[19:34:27] [Server thread/INFO]: Mob Spawn Range: 4
+[19:34:27] [Server thread/INFO]: Random Lighting Updates: false
+[19:34:27] [Server thread/INFO]: Structure Info Saving: true
+[19:34:27] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617 Monument: 10387313 Slime: 987234911
+[19:34:27] [Server thread/INFO]: Max TNT Explosions: 100
+[19:34:27] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[19:34:27] [Server thread/INFO]: Item Despawn Rate: 6000
+[19:34:27] [Server thread/INFO]: Item Merge Radius: 2.5
+[19:34:27] [Server thread/INFO]: View Distance: 5
+[19:34:27] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[19:34:27] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[19:34:27] [Server thread/INFO]: Experience Merge Radius: 3.0
+[19:34:27] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[19:34:27] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[19:34:27] [Server thread/INFO]: Preparing start region for level 0 (Seed: -725894166)
+[19:34:28] [Server thread/INFO]: Preparing spawn area: 6%
+[19:34:29] [Server thread/INFO]: Preparing start region for level 1 (Seed: -725894166)
+[19:34:29] [Server thread/INFO]: Preparing start region for level 2 (Seed: -725894166)
+[19:34:29] [Server thread/INFO]: [MCCore] Enabling MCCore v1.67
+[19:34:29] [Server thread/INFO]: Server version: 11202
+[19:34:29] [Server thread/INFO]: [WorldEdit] Enabling WorldEdit v6.1.9;caf0ad9
+[19:34:30] [Server thread/INFO]: WEPIF: Using the Bukkit Permissions API.
+[19:34:30] [Server thread/INFO]: [WorldEdit] Using com.sk89q.worldedit.bukkit.adapter.impl.Spigot_v1_12_R2 as the Bukkit adapter
+[19:34:30] [Server thread/INFO]: [LoginSecurity] Enabling LoginSecurity v3.2.0
+[19:34:30] [Server thread/INFO]: [LoginSecurity] Loading base translations from "en_us"
+[19:34:30] [Server thread/INFO]: [LoginSecurity] Loading specified translations from "en_us"
+[19:34:30] [Thread-5/WARN]: java.io.IOException: Server returned HTTP response code: 403 for URL: https://ci.destroystokyo.com/job/Paper/lastSuccessfulBuild/buildNumber
+[19:34:30] [Thread-5/WARN]: 	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream0(Unknown Source)
+[19:34:30] [Thread-5/WARN]: 	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream(Unknown Source)
+[19:34:30] [Thread-5/WARN]: 	at java.base/sun.net.www.protocol.https.HttpsURLConnectionImpl.getInputStream(Unknown Source)
+[19:34:30] [Thread-5/WARN]: 	at java.base/java.net.URL.openStream(Unknown Source)
+[19:34:30] [Thread-5/WARN]: 	at com.google.common.io.Resources$UrlByteSource.openStream(Resources.java:72)
+[19:34:30] [Thread-5/WARN]: 	at com.google.common.io.ByteSource$AsCharSource.openStream(ByteSource.java:456)
+[19:34:30] [Thread-5/WARN]: 	at com.google.common.io.CharSource.openBufferedStream(CharSource.java:107)
+[19:34:30] [Thread-5/WARN]: 	at org.bukkit.command.defaults.VersionCommand.getFromJenkins(VersionCommand.java:293)
+[19:34:30] [Thread-5/WARN]: 	at org.bukkit.command.defaults.VersionCommand.getDistance(VersionCommand.java:266)
+[19:34:30] [Thread-5/WARN]: 	at org.bukkit.command.defaults.VersionCommand.obtainVersion(VersionCommand.java:214)
+[19:34:30] [Thread-5/WARN]: 	at org.bukkit.command.defaults.VersionCommand.access$000(VersionCommand.java:37)
+[19:34:30] [Thread-5/WARN]: 	at org.bukkit.command.defaults.VersionCommand$1.run(VersionCommand.java:199)
+[19:34:30] [Thread-5/WARN]: 	at java.base/java.lang.Thread.run(Unknown Source)
+[19:34:30] [Server thread/INFO]: [LoginSecurity] Registering commands...
+[19:34:30] [Server thread/INFO]: [LoginSecurity] Registering listeners...
+[19:34:30] [Server thread/INFO]: [VeinMiner] Enabling VeinMiner v1.11.3
+[19:34:30] [Server thread/INFO]: [VeinMiner] Registering events
+[19:34:30] [Server thread/INFO]: [VeinMiner] Registering commands
+[19:34:30] [Server thread/INFO]: [VeinMiner] Enabling Plugin Metrics
+[19:34:30] [Server thread/INFO]: [VeinMiner] Thank you for enabling Metrics! I greatly appreciate the use of plugin statistics
+[19:34:30] [Server thread/INFO]: [VeinMiner] Loading configuration options to local memory
+[19:34:30] [Server thread/WARN]: [VeinMiner] Block id HUGE_MUSHRstOOM_2 not found! Ignoring
+[19:34:30] [Server thread/INFO]: [VeinMiner] Unknown world found... "WorldName". Ignoring...
+[19:34:30] [Server thread/INFO]: [CrisTreeCapitator] Enabling CrisTreeCapitator v6.4.4
+[19:34:30] [Server thread/INFO]: [CrisTreeCapitator] WorldGuard not found. Maybe WorldGuard or this plugin are not up to date?
+[19:34:30] [Server thread/WARN]: [CrisTreeCapitator] Material "OAK_LOG" in extra_logs.json could not be recognized as any in-game Material.
+[19:34:30] [Server thread/WARN]: [CrisTreeCapitator] Material "OAK_LOG" in extra_logs.json could not be recognized as any in-game Material.
+[19:34:30] [Server thread/WARN]: [CrisTreeCapitator] Material "OAK_LOG" in extra_logs.json could not be recognized as any in-game Material.
+[19:34:30] [Server thread/WARN]: [CrisTreeCapitator] Material "OAK_LOG" in extra_logs.json could not be recognized as any in-game Material.
+[19:34:30] [Server thread/INFO]: [CrisTreeCapitator] Logs from JSON: [null, null, null, null]
+[19:34:30] [Server thread/WARN]: [CrisTreeCapitator] Material "OAK_LEAVES" in extra_leaves.json could not be recognized as any in-game Material.
+[19:34:30] [Server thread/WARN]: [CrisTreeCapitator] Material "OAK_LEAVES" in extra_leaves.json could not be recognized as any in-game Material.
+[19:34:30] [Server thread/WARN]: [CrisTreeCapitator] Material "OAK_LEAVES" in extra_leaves.json could not be recognized as any in-game Material.
+[19:34:30] [Server thread/WARN]: [CrisTreeCapitator] Material "OAK_LEAVES" in extra_leaves.json could not be recognized as any in-game Material.
+[19:34:30] [Server thread/INFO]: [CrisTreeCapitator] Leaves from JSON: [null, null, null, null]
+[19:34:30] [Server thread/INFO]: [CrisTreeCapitator] Enabled
+[19:34:30] [Server thread/INFO]: [CS-CoreLib] Enabling CS-CoreLib vv1.6
+[19:34:30] [Server thread/INFO]: [UltimateHomes] Enabling UltimateHomes v3.1
+[19:34:30] [Server thread/INFO]: 
+[19:34:30] [Server thread/INFO]: --------------------------------------
+[19:34:30] [Server thread/INFO]:        UltimateHomes by kixmc
+[19:34:30] [Server thread/INFO]:        Enabled on version 3.1
+[19:34:30] [Server thread/INFO]: --------------------------------------
+[19:34:30] [Server thread/INFO]:  
+[19:34:30] [Server thread/INFO]: [Essentials] Enabling Essentials v2.21.2
+[19:34:31] [Server thread/INFO]: [Essentials] Attempting to convert old kits in config.yml to new kits.yml
+[19:34:31] [Server thread/INFO]: [Essentials] No kits found to migrate.
+[19:34:31] [Server thread/INFO]: [Essentials] Selected Fixed Height World Info Provider as the provider for WorldInfoProvider
+[19:34:31] [Server thread/INFO]: [Essentials] Selected Legacy InventoryView Abstract Class ABI Provider as the provider for InventoryViewProvider
+[19:34:31] [Server thread/INFO]: [Essentials] Selected 1.9-1.12.2 Spawn Egg Provider as the provider for SpawnEggProvider
+[19:34:31] [Server thread/INFO]: [Essentials] Selected 1.12.2+ Player Locale Provider as the provider for PlayerLocaleProvider
+[19:34:31] [Server thread/INFO]: [Essentials] Selected Reflection Persistent Data Container Provider as the provider for PersistentDataProvider
+[19:34:31] [Server thread/INFO]: [Essentials] No provider found for SerializationProvider, but it is nullable
+[19:34:31] [Server thread/INFO]: [Essentials] Selected Legacy Biome Name Provider as the provider for BiomeNameProvider
+[19:34:31] [Server thread/INFO]: [Essentials] No provider found for BiomeKeyProvider, but it is nullable
+[19:34:31] [Server thread/INFO]: [Essentials] Selected 1.11+ Item Unbreakable Provider as the provider for ItemUnbreakableProvider
+[19:34:31] [Server thread/INFO]: [Essentials] Selected Reflection Formatted Command Alias Provider as the provider for FormattedCommandAliasProvider
+[19:34:31] [Server thread/INFO]: [Essentials] Selected Legacy Damage Event Provider as the provider for DamageEventProvider
+[19:34:31] [Server thread/INFO]: [Essentials] Selected Reflection Server State Provider as the provider for ServerStateProvider
+[19:34:31] [Server thread/INFO]: [Essentials] Selected 1.12+ Spawner Block Provider as the provider for SpawnerBlockProvider
+[19:34:31] [Server thread/INFO]: [Essentials] Selected Legacy Banner Meta Provider as the provider for BannerDataProvider
+[19:34:31] [Server thread/INFO]: [Essentials] Selected Reflection Online Mode Provider as the provider for OnlineModeProvider
+[19:34:31] [Server thread/INFO]: [Essentials] No provider found for MaterialTagProvider, but it is nullable
+[19:34:31] [Server thread/INFO]: [Essentials] Selected 1.9-1.20.4 Potion Meta Provider as the provider for PotionMetaProvider
+[19:34:31] [Server thread/INFO]: [Essentials] Selected Reflection Sync Commands Provider as the provider for SyncCommandsProvider
+[19:34:31] [Server thread/INFO]: [Essentials] Selected Paper Known Commands Provider as the provider for KnownCommandsProvider
+[19:34:31] [Server thread/INFO]: [Essentials] No provider found for TickCountProvider, but it is nullable
+[19:34:31] [Server thread/INFO]: [Essentials] No provider found for SignDataProvider, but it is nullable
+[19:34:31] [Server thread/INFO]: [Essentials] No provider found for ContainerProvider, but it is nullable
+[19:34:31] [Server thread/INFO]: [Essentials] Selected 1.8.3+ Spawner Item Provider as the provider for SpawnerItemProvider
+[19:34:31] [Server thread/INFO]: [Essentials] Loaded 853 items from items.csv.
+[19:34:31] [Server thread/INFO]: [Essentials] Using locale en
+[19:34:31] [Server thread/INFO]: [Essentials] ServerListPingEvent: Spigot iterator API
+[19:34:31] [Server thread/INFO]: [Essentials] Starting Metrics. Opt-out using the global bStats config.
+[19:34:31] [Server thread/INFO]: [Vault] [Economy] Essentials Economy hooked.
+[19:34:31] [Server thread/INFO]: [Essentials] Using config file enhanced permissions.
+[19:34:31] [Server thread/INFO]: [Essentials] Permissions listed in as player-commands will be given to all users.
+[19:34:31] [Server thread/INFO]: [EssentialsChat] Enabling EssentialsChat v2.21.2
+[19:34:31] [Server thread/INFO]: [EssentialsChat] Starting Metrics. Opt-out using the global bStats config.
+[19:34:31] [Server thread/INFO]: [InvSee++] Enabling InvSeePlusPlus v0.30.11
+[19:34:31] [Server thread/INFO]: [InvSee++] Detected server software: CraftBukkit version 1.12.2
+[19:34:32] [Server thread/INFO]: [EssentialsSpawn] Enabling EssentialsSpawn v2.21.2
+[19:34:32] [Server thread/INFO]: [EssentialsSpawn] Starting Metrics. Opt-out using the global bStats config.
+[19:34:32] [Server thread/INFO]: [InvSee++_Clear] Enabling InvSeePlusPlus_Clear v0.30.11
+[19:34:32] [Server thread/INFO]: [InvSee++_Give] Enabling InvSeePlusPlus_Give v0.30.11
+[19:34:32] [Server thread/WARN]: Could not register alias sell because it contains commands that do not exist: economyshopgui:sellall $1-
+[19:34:32] [Server thread/INFO]: Done (5.511s)! For help, type "help" or "?"
+[19:34:32] [Server thread/INFO]: Timings Reset
+[19:34:32] [Server thread/INFO]: [Essentials] Essentials found a compatible payment resolution method: Vault Compatibility Layer (v1.7.3-b131)!
+[19:34:32] [Craft Scheduler Thread - 1/INFO]: [Essentials] Fetching version information...
+[19:34:32] [Craft Scheduler Thread - 0/INFO]: [Vault] Checking for Updates ... 
+[19:34:33] [Craft Scheduler Thread - 0/INFO]: [Vault] No new version available
+[19:42:28] [User Authenticator #1/INFO]: UUID of player Hqdes is e643b88b-b4a6-3cc9-9ad8-75c04c1bb80a
+[19:42:29] [Server thread/INFO]: Hqdes[/0:0:0:0:0:0:0:1%0:44618] logged in with entity id 57 at ([world]-106.73010338803611, 72.0, 246.69999998807907)
+[19:43:48] [Server thread/INFO]: Hqdes lost connection: Disconnected
+[19:43:48] [Server thread/INFO]: Hqdes left the game
+[19:46:48] [User Authenticator #2/INFO]: UUID of player Hqdes is e643b88b-b4a6-3cc9-9ad8-75c04c1bb80a
+[19:46:48] [Server thread/INFO]: Hqdes[/0:0:0:0:0:0:0:1%0:58658] logged in with entity id 297 at ([world]-95.17056714491761, 72.0, 249.5348691408158)
+[19:53:32] [Server thread/INFO]: Hqdes lost connection: Disconnected
+[19:53:32] [Server thread/INFO]: Hqdes left the game
+[19:59:04] [User Authenticator #3/INFO]: UUID of player artemiswar15 is 5df2a92a-3c08-33f2-b363-26275929edd4
+[19:59:04] [Server thread/INFO]: artemiswar15[/0:0:0:0:0:0:0:1%0:56012] logged in with entity id 780 at ([world]248.5, 64.0, 259.5)
+[19:59:04] [Server thread/INFO]: artemiswar15 has made the advancement [Getting an Upgrade]
+[20:00:49] [Server thread/ERROR]: Could not pass event BlockBreakEvent to CrisTreeCapitator v6.4.4
+org.bukkit.event.EventException: null
+	at com.destroystokyo.paper.event.executor.MethodHandleEventExecutor.execute(MethodHandleEventExecutor.java:37) ~[patched_1.12.2.jar:git-Paper-1620]
+	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:78) ~[patched_1.12.2.jar:git-Paper-1620]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:62) ~[patched_1.12.2.jar:git-Paper-1620]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:513) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerInteractManager.breakBlock(PlayerInteractManager.java:322) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerInteractManager.a(PlayerInteractManager.java:193) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerConnection.a(PlayerConnection.java:934) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PacketPlayInBlockDig.a(SourceFile:40) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PacketPlayInBlockDig.a(SourceFile:10) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerConnectionUtils.lambda$ensureMainThread$0(PlayerConnectionUtils.java:14) ~[patched_1.12.2.jar:git-Paper-1620]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Unknown Source) ~[?:?]
+	at java.util.concurrent.FutureTask.run(Unknown Source) ~[?:?]
+	at net.minecraft.server.v1_12_R1.SystemUtils.a(SourceFile:46) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.D(MinecraftServer.java:850) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.DedicatedServer.D(DedicatedServer.java:423) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.C(MinecraftServer.java:774) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.run(MinecraftServer.java:666) ~[patched_1.12.2.jar:git-Paper-1620]
+	at java.lang.Thread.run(Unknown Source) [?:?]
+Caused by: java.lang.NoSuchMethodError: 'org.bukkit.block.data.BlockData org.bukkit.block.Block.getBlockData()'
+	at main.TreeCapitator.onBlockBreak(TreeCapitator.java:362) ~[?:?]
+	at com.destroystokyo.paper.event.executor.MethodHandleEventExecutor.execute(MethodHandleEventExecutor.java:35) ~[patched_1.12.2.jar:git-Paper-1620]
+	... 17 more
+[20:01:42] [Server thread/INFO]: [OrePlus] Loaded default rules: 1 clear rules found
+[20:01:42] [Server thread/INFO]: [OrePlus] Loaded default rules: 4 generator rules found
+[20:02:11] [Server thread/ERROR]: Could not pass event BlockBreakEvent to CrisTreeCapitator v6.4.4
+org.bukkit.event.EventException: null
+	at com.destroystokyo.paper.event.executor.MethodHandleEventExecutor.execute(MethodHandleEventExecutor.java:37) ~[patched_1.12.2.jar:git-Paper-1620]
+	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:78) ~[patched_1.12.2.jar:git-Paper-1620]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:62) ~[patched_1.12.2.jar:git-Paper-1620]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:513) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerInteractManager.breakBlock(PlayerInteractManager.java:322) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerInteractManager.a(PlayerInteractManager.java:193) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerConnection.a(PlayerConnection.java:934) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PacketPlayInBlockDig.a(SourceFile:40) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PacketPlayInBlockDig.a(SourceFile:10) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerConnectionUtils.lambda$ensureMainThread$0(PlayerConnectionUtils.java:14) ~[patched_1.12.2.jar:git-Paper-1620]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Unknown Source) ~[?:?]
+	at java.util.concurrent.FutureTask.run(Unknown Source) ~[?:?]
+	at net.minecraft.server.v1_12_R1.SystemUtils.a(SourceFile:46) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.D(MinecraftServer.java:850) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.DedicatedServer.D(DedicatedServer.java:423) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.C(MinecraftServer.java:774) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.run(MinecraftServer.java:666) ~[patched_1.12.2.jar:git-Paper-1620]
+	at java.lang.Thread.run(Unknown Source) [?:?]
+Caused by: java.lang.NoSuchMethodError: 'org.bukkit.block.data.BlockData org.bukkit.block.Block.getBlockData()'
+	at main.TreeCapitator.onBlockBreak(TreeCapitator.java:362) ~[?:?]
+	at com.destroystokyo.paper.event.executor.MethodHandleEventExecutor.execute(MethodHandleEventExecutor.java:35) ~[patched_1.12.2.jar:git-Paper-1620]
+	... 17 more
+[20:02:13] [Server thread/ERROR]: Could not pass event BlockBreakEvent to CrisTreeCapitator v6.4.4
+org.bukkit.event.EventException: null
+	at com.destroystokyo.paper.event.executor.MethodHandleEventExecutor.execute(MethodHandleEventExecutor.java:37) ~[patched_1.12.2.jar:git-Paper-1620]
+	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:78) ~[patched_1.12.2.jar:git-Paper-1620]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:62) ~[patched_1.12.2.jar:git-Paper-1620]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:513) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerInteractManager.breakBlock(PlayerInteractManager.java:322) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerInteractManager.a(PlayerInteractManager.java:193) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerConnection.a(PlayerConnection.java:934) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PacketPlayInBlockDig.a(SourceFile:40) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PacketPlayInBlockDig.a(SourceFile:10) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerConnectionUtils.lambda$ensureMainThread$0(PlayerConnectionUtils.java:14) ~[patched_1.12.2.jar:git-Paper-1620]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Unknown Source) ~[?:?]
+	at java.util.concurrent.FutureTask.run(Unknown Source) ~[?:?]
+	at net.minecraft.server.v1_12_R1.SystemUtils.a(SourceFile:46) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.D(MinecraftServer.java:850) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.DedicatedServer.D(DedicatedServer.java:423) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.C(MinecraftServer.java:774) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.run(MinecraftServer.java:666) ~[patched_1.12.2.jar:git-Paper-1620]
+	at java.lang.Thread.run(Unknown Source) [?:?]
+Caused by: java.lang.NoSuchMethodError: 'org.bukkit.block.data.BlockData org.bukkit.block.Block.getBlockData()'
+	at main.TreeCapitator.onBlockBreak(TreeCapitator.java:362) ~[?:?]
+	at com.destroystokyo.paper.event.executor.MethodHandleEventExecutor.execute(MethodHandleEventExecutor.java:35) ~[patched_1.12.2.jar:git-Paper-1620]
+	... 17 more
+[20:02:22] [User Authenticator #4/INFO]: UUID of player Hqdes is e643b88b-b4a6-3cc9-9ad8-75c04c1bb80a
+[20:02:22] [Server thread/INFO]: Hqdes[/0:0:0:0:0:0:0:1%0:41908] logged in with entity id 1260 at ([world]-96.3071455359678, 72.0, 249.7680236106547)
+[20:02:28] [Server thread/INFO]: Hqdes lost connection: Disconnected
+[20:02:28] [Server thread/INFO]: Hqdes left the game
+[20:02:42] [Server thread/INFO]: artemiswar15 issued server command: /suicide
+[20:02:42] [Server thread/INFO]: artemiswar15 died
+[20:03:17] [Server thread/ERROR]: Could not pass event BlockBreakEvent to CrisTreeCapitator v6.4.4
 org.bukkit.event.EventException: null
 	at com.destroystokyo.paper.event.executor.MethodHandleEventExecutor.execute(MethodHandleEventExecutor.java:37) ~[patched_1.12.2.jar:git-Paper-1620]
 	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:78) ~[patched_1.12.2.jar:git-Paper-1620]
@@ -281,19 +340,158 @@ Caused by: java.lang.NoSuchMethodError: 'org.bukkit.block.data.BlockData org.buk
 	at main.TreeCapitator.onBlockBreak(TreeCapitator.java:362) ~[?:?]
 	at com.destroystokyo.paper.event.executor.MethodHandleEventExecutor.execute(MethodHandleEventExecutor.java:35) ~[patched_1.12.2.jar:git-Paper-1620]
 	... 17 more
-[13:22:38] [Server thread/INFO]: SERVER issued server command: /sethome
-[13:22:39] [Server thread/INFO]: SERVER fell from a high place
-[13:22:39] [Server thread/INFO]: SERVER issued server command: /hoem
-[13:22:56] [Server thread/INFO]: SERVER issued server command: /gamemode s
-[13:22:59] [Server thread/INFO]: SERVER issued server command: /gamemode c
-[13:23:19] [Server thread/ERROR]: Could not pass event BlockBreakEvent to CrisTreeCapitator v6.4.4
+[20:03:18] [Server thread/ERROR]: Could not pass event BlockBreakEvent to CrisTreeCapitator v6.4.4
 org.bukkit.event.EventException: null
 	at com.destroystokyo.paper.event.executor.MethodHandleEventExecutor.execute(MethodHandleEventExecutor.java:37) ~[patched_1.12.2.jar:git-Paper-1620]
 	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:78) ~[patched_1.12.2.jar:git-Paper-1620]
 	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:62) ~[patched_1.12.2.jar:git-Paper-1620]
 	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:513) ~[patched_1.12.2.jar:git-Paper-1620]
 	at net.minecraft.server.v1_12_R1.PlayerInteractManager.breakBlock(PlayerInteractManager.java:322) ~[patched_1.12.2.jar:git-Paper-1620]
-	at net.minecraft.server.v1_12_R1.PlayerInteractManager.a(PlayerInteractManager.java:124) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerInteractManager.a(PlayerInteractManager.java:221) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerConnection.a(PlayerConnection.java:948) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PacketPlayInBlockDig.a(SourceFile:40) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PacketPlayInBlockDig.a(SourceFile:10) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerConnectionUtils.lambda$ensureMainThread$0(PlayerConnectionUtils.java:14) ~[patched_1.12.2.jar:git-Paper-1620]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Unknown Source) ~[?:?]
+	at java.util.concurrent.FutureTask.run(Unknown Source) ~[?:?]
+	at net.minecraft.server.v1_12_R1.SystemUtils.a(SourceFile:46) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.D(MinecraftServer.java:850) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.DedicatedServer.D(DedicatedServer.java:423) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.C(MinecraftServer.java:774) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.run(MinecraftServer.java:666) ~[patched_1.12.2.jar:git-Paper-1620]
+	at java.lang.Thread.run(Unknown Source) [?:?]
+Caused by: java.lang.NoSuchMethodError: 'org.bukkit.block.data.BlockData org.bukkit.block.Block.getBlockData()'
+	at main.TreeCapitator.onBlockBreak(TreeCapitator.java:362) ~[?:?]
+	at com.destroystokyo.paper.event.executor.MethodHandleEventExecutor.execute(MethodHandleEventExecutor.java:35) ~[patched_1.12.2.jar:git-Paper-1620]
+	... 17 more
+[20:03:19] [Server thread/ERROR]: Could not pass event BlockBreakEvent to CrisTreeCapitator v6.4.4
+org.bukkit.event.EventException: null
+	at com.destroystokyo.paper.event.executor.MethodHandleEventExecutor.execute(MethodHandleEventExecutor.java:37) ~[patched_1.12.2.jar:git-Paper-1620]
+	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:78) ~[patched_1.12.2.jar:git-Paper-1620]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:62) ~[patched_1.12.2.jar:git-Paper-1620]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:513) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerInteractManager.breakBlock(PlayerInteractManager.java:322) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerInteractManager.a(PlayerInteractManager.java:221) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerConnection.a(PlayerConnection.java:948) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PacketPlayInBlockDig.a(SourceFile:40) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PacketPlayInBlockDig.a(SourceFile:10) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerConnectionUtils.lambda$ensureMainThread$0(PlayerConnectionUtils.java:14) ~[patched_1.12.2.jar:git-Paper-1620]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Unknown Source) ~[?:?]
+	at java.util.concurrent.FutureTask.run(Unknown Source) ~[?:?]
+	at net.minecraft.server.v1_12_R1.SystemUtils.a(SourceFile:46) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.D(MinecraftServer.java:850) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.DedicatedServer.D(DedicatedServer.java:423) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.C(MinecraftServer.java:774) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.run(MinecraftServer.java:666) ~[patched_1.12.2.jar:git-Paper-1620]
+	at java.lang.Thread.run(Unknown Source) [?:?]
+Caused by: java.lang.NoSuchMethodError: 'org.bukkit.block.data.BlockData org.bukkit.block.Block.getBlockData()'
+	at main.TreeCapitator.onBlockBreak(TreeCapitator.java:362) ~[?:?]
+	at com.destroystokyo.paper.event.executor.MethodHandleEventExecutor.execute(MethodHandleEventExecutor.java:35) ~[patched_1.12.2.jar:git-Paper-1620]
+	... 17 more
+[20:03:36] [Server thread/ERROR]: Could not pass event BlockBreakEvent to CrisTreeCapitator v6.4.4
+org.bukkit.event.EventException: null
+	at com.destroystokyo.paper.event.executor.MethodHandleEventExecutor.execute(MethodHandleEventExecutor.java:37) ~[patched_1.12.2.jar:git-Paper-1620]
+	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:78) ~[patched_1.12.2.jar:git-Paper-1620]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:62) ~[patched_1.12.2.jar:git-Paper-1620]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:513) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerInteractManager.breakBlock(PlayerInteractManager.java:322) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerInteractManager.a(PlayerInteractManager.java:221) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerConnection.a(PlayerConnection.java:948) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PacketPlayInBlockDig.a(SourceFile:40) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PacketPlayInBlockDig.a(SourceFile:10) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerConnectionUtils.lambda$ensureMainThread$0(PlayerConnectionUtils.java:14) ~[patched_1.12.2.jar:git-Paper-1620]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Unknown Source) ~[?:?]
+	at java.util.concurrent.FutureTask.run(Unknown Source) ~[?:?]
+	at net.minecraft.server.v1_12_R1.SystemUtils.a(SourceFile:46) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.D(MinecraftServer.java:850) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.DedicatedServer.D(DedicatedServer.java:423) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.C(MinecraftServer.java:774) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.run(MinecraftServer.java:666) ~[patched_1.12.2.jar:git-Paper-1620]
+	at java.lang.Thread.run(Unknown Source) [?:?]
+Caused by: java.lang.NoSuchMethodError: 'org.bukkit.block.data.BlockData org.bukkit.block.Block.getBlockData()'
+	at main.TreeCapitator.onBlockBreak(TreeCapitator.java:362) ~[?:?]
+	at com.destroystokyo.paper.event.executor.MethodHandleEventExecutor.execute(MethodHandleEventExecutor.java:35) ~[patched_1.12.2.jar:git-Paper-1620]
+	... 17 more
+[20:03:42] [Server thread/ERROR]: Could not pass event BlockBreakEvent to CrisTreeCapitator v6.4.4
+org.bukkit.event.EventException: null
+	at com.destroystokyo.paper.event.executor.MethodHandleEventExecutor.execute(MethodHandleEventExecutor.java:37) ~[patched_1.12.2.jar:git-Paper-1620]
+	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:78) ~[patched_1.12.2.jar:git-Paper-1620]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:62) ~[patched_1.12.2.jar:git-Paper-1620]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:513) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerInteractManager.breakBlock(PlayerInteractManager.java:322) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerInteractManager.a(PlayerInteractManager.java:221) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerConnection.a(PlayerConnection.java:948) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PacketPlayInBlockDig.a(SourceFile:40) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PacketPlayInBlockDig.a(SourceFile:10) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerConnectionUtils.lambda$ensureMainThread$0(PlayerConnectionUtils.java:14) ~[patched_1.12.2.jar:git-Paper-1620]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Unknown Source) ~[?:?]
+	at java.util.concurrent.FutureTask.run(Unknown Source) ~[?:?]
+	at net.minecraft.server.v1_12_R1.SystemUtils.a(SourceFile:46) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.D(MinecraftServer.java:850) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.DedicatedServer.D(DedicatedServer.java:423) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.C(MinecraftServer.java:774) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.run(MinecraftServer.java:666) ~[patched_1.12.2.jar:git-Paper-1620]
+	at java.lang.Thread.run(Unknown Source) [?:?]
+Caused by: java.lang.NoSuchMethodError: 'org.bukkit.block.data.BlockData org.bukkit.block.Block.getBlockData()'
+	at main.TreeCapitator.onBlockBreak(TreeCapitator.java:362) ~[?:?]
+	at com.destroystokyo.paper.event.executor.MethodHandleEventExecutor.execute(MethodHandleEventExecutor.java:35) ~[patched_1.12.2.jar:git-Paper-1620]
+	... 17 more
+[20:03:43] [Server thread/ERROR]: Could not pass event BlockBreakEvent to CrisTreeCapitator v6.4.4
+org.bukkit.event.EventException: null
+	at com.destroystokyo.paper.event.executor.MethodHandleEventExecutor.execute(MethodHandleEventExecutor.java:37) ~[patched_1.12.2.jar:git-Paper-1620]
+	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:78) ~[patched_1.12.2.jar:git-Paper-1620]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:62) ~[patched_1.12.2.jar:git-Paper-1620]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:513) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerInteractManager.breakBlock(PlayerInteractManager.java:322) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerInteractManager.a(PlayerInteractManager.java:221) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerConnection.a(PlayerConnection.java:948) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PacketPlayInBlockDig.a(SourceFile:40) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PacketPlayInBlockDig.a(SourceFile:10) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerConnectionUtils.lambda$ensureMainThread$0(PlayerConnectionUtils.java:14) ~[patched_1.12.2.jar:git-Paper-1620]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Unknown Source) ~[?:?]
+	at java.util.concurrent.FutureTask.run(Unknown Source) ~[?:?]
+	at net.minecraft.server.v1_12_R1.SystemUtils.a(SourceFile:46) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.D(MinecraftServer.java:850) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.DedicatedServer.D(DedicatedServer.java:423) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.C(MinecraftServer.java:774) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.run(MinecraftServer.java:666) ~[patched_1.12.2.jar:git-Paper-1620]
+	at java.lang.Thread.run(Unknown Source) [?:?]
+Caused by: java.lang.NoSuchMethodError: 'org.bukkit.block.data.BlockData org.bukkit.block.Block.getBlockData()'
+	at main.TreeCapitator.onBlockBreak(TreeCapitator.java:362) ~[?:?]
+	at com.destroystokyo.paper.event.executor.MethodHandleEventExecutor.execute(MethodHandleEventExecutor.java:35) ~[patched_1.12.2.jar:git-Paper-1620]
+	... 17 more
+[20:03:43] [Server thread/ERROR]: Could not pass event BlockBreakEvent to CrisTreeCapitator v6.4.4
+org.bukkit.event.EventException: null
+	at com.destroystokyo.paper.event.executor.MethodHandleEventExecutor.execute(MethodHandleEventExecutor.java:37) ~[patched_1.12.2.jar:git-Paper-1620]
+	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:78) ~[patched_1.12.2.jar:git-Paper-1620]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:62) ~[patched_1.12.2.jar:git-Paper-1620]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:513) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerInteractManager.breakBlock(PlayerInteractManager.java:322) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerInteractManager.a(PlayerInteractManager.java:221) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerConnection.a(PlayerConnection.java:948) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PacketPlayInBlockDig.a(SourceFile:40) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PacketPlayInBlockDig.a(SourceFile:10) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerConnectionUtils.lambda$ensureMainThread$0(PlayerConnectionUtils.java:14) ~[patched_1.12.2.jar:git-Paper-1620]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Unknown Source) ~[?:?]
+	at java.util.concurrent.FutureTask.run(Unknown Source) ~[?:?]
+	at net.minecraft.server.v1_12_R1.SystemUtils.a(SourceFile:46) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.D(MinecraftServer.java:850) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.DedicatedServer.D(DedicatedServer.java:423) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.C(MinecraftServer.java:774) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.run(MinecraftServer.java:666) ~[patched_1.12.2.jar:git-Paper-1620]
+	at java.lang.Thread.run(Unknown Source) [?:?]
+Caused by: java.lang.NoSuchMethodError: 'org.bukkit.block.data.BlockData org.bukkit.block.Block.getBlockData()'
+	at main.TreeCapitator.onBlockBreak(TreeCapitator.java:362) ~[?:?]
+	at com.destroystokyo.paper.event.executor.MethodHandleEventExecutor.execute(MethodHandleEventExecutor.java:35) ~[patched_1.12.2.jar:git-Paper-1620]
+	... 17 more
+[20:03:44] [Server thread/ERROR]: Could not pass event BlockBreakEvent to CrisTreeCapitator v6.4.4
+org.bukkit.event.EventException: null
+	at com.destroystokyo.paper.event.executor.MethodHandleEventExecutor.execute(MethodHandleEventExecutor.java:37) ~[patched_1.12.2.jar:git-Paper-1620]
+	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:78) ~[patched_1.12.2.jar:git-Paper-1620]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:62) ~[patched_1.12.2.jar:git-Paper-1620]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:513) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerInteractManager.breakBlock(PlayerInteractManager.java:322) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerInteractManager.a(PlayerInteractManager.java:193) ~[patched_1.12.2.jar:git-Paper-1620]
 	at net.minecraft.server.v1_12_R1.PlayerConnection.a(PlayerConnection.java:934) ~[patched_1.12.2.jar:git-Paper-1620]
 	at net.minecraft.server.v1_12_R1.PacketPlayInBlockDig.a(SourceFile:40) ~[patched_1.12.2.jar:git-Paper-1620]
 	at net.minecraft.server.v1_12_R1.PacketPlayInBlockDig.a(SourceFile:10) ~[patched_1.12.2.jar:git-Paper-1620]
@@ -310,14 +508,38 @@ Caused by: java.lang.NoSuchMethodError: 'org.bukkit.block.data.BlockData org.buk
 	at main.TreeCapitator.onBlockBreak(TreeCapitator.java:362) ~[?:?]
 	at com.destroystokyo.paper.event.executor.MethodHandleEventExecutor.execute(MethodHandleEventExecutor.java:35) ~[patched_1.12.2.jar:git-Paper-1620]
 	... 17 more
-[13:23:26] [Server thread/ERROR]: Could not pass event BlockBreakEvent to CrisTreeCapitator v6.4.4
+[20:03:44] [Server thread/ERROR]: Could not pass event BlockBreakEvent to CrisTreeCapitator v6.4.4
 org.bukkit.event.EventException: null
 	at com.destroystokyo.paper.event.executor.MethodHandleEventExecutor.execute(MethodHandleEventExecutor.java:37) ~[patched_1.12.2.jar:git-Paper-1620]
 	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:78) ~[patched_1.12.2.jar:git-Paper-1620]
 	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:62) ~[patched_1.12.2.jar:git-Paper-1620]
 	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:513) ~[patched_1.12.2.jar:git-Paper-1620]
 	at net.minecraft.server.v1_12_R1.PlayerInteractManager.breakBlock(PlayerInteractManager.java:322) ~[patched_1.12.2.jar:git-Paper-1620]
-	at net.minecraft.server.v1_12_R1.PlayerInteractManager.a(PlayerInteractManager.java:124) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerInteractManager.a(PlayerInteractManager.java:221) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerConnection.a(PlayerConnection.java:948) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PacketPlayInBlockDig.a(SourceFile:40) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PacketPlayInBlockDig.a(SourceFile:10) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerConnectionUtils.lambda$ensureMainThread$0(PlayerConnectionUtils.java:14) ~[patched_1.12.2.jar:git-Paper-1620]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Unknown Source) ~[?:?]
+	at java.util.concurrent.FutureTask.run(Unknown Source) ~[?:?]
+	at net.minecraft.server.v1_12_R1.SystemUtils.a(SourceFile:46) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.D(MinecraftServer.java:850) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.DedicatedServer.D(DedicatedServer.java:423) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.C(MinecraftServer.java:774) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.run(MinecraftServer.java:666) ~[patched_1.12.2.jar:git-Paper-1620]
+	at java.lang.Thread.run(Unknown Source) [?:?]
+Caused by: java.lang.NoSuchMethodError: 'org.bukkit.block.data.BlockData org.bukkit.block.Block.getBlockData()'
+	at main.TreeCapitator.onBlockBreak(TreeCapitator.java:362) ~[?:?]
+	at com.destroystokyo.paper.event.executor.MethodHandleEventExecutor.execute(MethodHandleEventExecutor.java:35) ~[patched_1.12.2.jar:git-Paper-1620]
+	... 17 more
+[20:04:05] [Server thread/ERROR]: Could not pass event BlockBreakEvent to CrisTreeCapitator v6.4.4
+org.bukkit.event.EventException: null
+	at com.destroystokyo.paper.event.executor.MethodHandleEventExecutor.execute(MethodHandleEventExecutor.java:37) ~[patched_1.12.2.jar:git-Paper-1620]
+	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:78) ~[patched_1.12.2.jar:git-Paper-1620]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:62) ~[patched_1.12.2.jar:git-Paper-1620]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:513) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerInteractManager.breakBlock(PlayerInteractManager.java:322) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerInteractManager.a(PlayerInteractManager.java:193) ~[patched_1.12.2.jar:git-Paper-1620]
 	at net.minecraft.server.v1_12_R1.PlayerConnection.a(PlayerConnection.java:934) ~[patched_1.12.2.jar:git-Paper-1620]
 	at net.minecraft.server.v1_12_R1.PacketPlayInBlockDig.a(SourceFile:40) ~[patched_1.12.2.jar:git-Paper-1620]
 	at net.minecraft.server.v1_12_R1.PacketPlayInBlockDig.a(SourceFile:10) ~[patched_1.12.2.jar:git-Paper-1620]
@@ -334,15 +556,18 @@ Caused by: java.lang.NoSuchMethodError: 'org.bukkit.block.data.BlockData org.buk
 	at main.TreeCapitator.onBlockBreak(TreeCapitator.java:362) ~[?:?]
 	at com.destroystokyo.paper.event.executor.MethodHandleEventExecutor.execute(MethodHandleEventExecutor.java:35) ~[patched_1.12.2.jar:git-Paper-1620]
 	... 17 more
-[13:23:51] [Server thread/ERROR]: Could not pass event BlockBreakEvent to CrisTreeCapitator v6.4.4
+[20:05:08] [Server thread/INFO]: artemiswar15 has made the advancement [Sweet dreams]
+[20:06:23] [Server thread/INFO]: artemiswar15 has made the advancement [Cover Me With Diamonds]
+[20:06:23] [Server thread/INFO]: artemiswar15 has made the advancement [Diamonds!]
+[20:10:53] [Server thread/ERROR]: Could not pass event BlockBreakEvent to CrisTreeCapitator v6.4.4
 org.bukkit.event.EventException: null
 	at com.destroystokyo.paper.event.executor.MethodHandleEventExecutor.execute(MethodHandleEventExecutor.java:37) ~[patched_1.12.2.jar:git-Paper-1620]
 	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:78) ~[patched_1.12.2.jar:git-Paper-1620]
 	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:62) ~[patched_1.12.2.jar:git-Paper-1620]
 	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:513) ~[patched_1.12.2.jar:git-Paper-1620]
 	at net.minecraft.server.v1_12_R1.PlayerInteractManager.breakBlock(PlayerInteractManager.java:322) ~[patched_1.12.2.jar:git-Paper-1620]
-	at net.minecraft.server.v1_12_R1.PlayerInteractManager.a(PlayerInteractManager.java:124) ~[patched_1.12.2.jar:git-Paper-1620]
-	at net.minecraft.server.v1_12_R1.PlayerConnection.a(PlayerConnection.java:934) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerInteractManager.a(PlayerInteractManager.java:221) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerConnection.a(PlayerConnection.java:948) ~[patched_1.12.2.jar:git-Paper-1620]
 	at net.minecraft.server.v1_12_R1.PacketPlayInBlockDig.a(SourceFile:40) ~[patched_1.12.2.jar:git-Paper-1620]
 	at net.minecraft.server.v1_12_R1.PacketPlayInBlockDig.a(SourceFile:10) ~[patched_1.12.2.jar:git-Paper-1620]
 	at net.minecraft.server.v1_12_R1.PlayerConnectionUtils.lambda$ensureMainThread$0(PlayerConnectionUtils.java:14) ~[patched_1.12.2.jar:git-Paper-1620]
@@ -358,15 +583,22 @@ Caused by: java.lang.NoSuchMethodError: 'org.bukkit.block.data.BlockData org.buk
 	at main.TreeCapitator.onBlockBreak(TreeCapitator.java:362) ~[?:?]
 	at com.destroystokyo.paper.event.executor.MethodHandleEventExecutor.execute(MethodHandleEventExecutor.java:35) ~[patched_1.12.2.jar:git-Paper-1620]
 	... 17 more
-[13:23:54] [Server thread/ERROR]: Could not pass event BlockBreakEvent to CrisTreeCapitator v6.4.4
+[20:10:54] [Server thread/INFO]: artemiswar15 has made the advancement [Stone Age]
+[20:11:34] [User Authenticator #5/INFO]: UUID of player Hqdes is e643b88b-b4a6-3cc9-9ad8-75c04c1bb80a
+[20:11:34] [Server thread/INFO]: Hqdes[/0:0:0:0:0:0:0:1%0:34678] logged in with entity id 2325 at ([world]-96.3071455359678, 72.0, 249.7680236106547)
+[20:12:02] [Async Chat Thread - #0/INFO]: <artemiswar15> hi
+[20:12:04] [Async Chat Thread - #0/INFO]: <Hqdes> hi
+[20:12:08] [Async Chat Thread - #0/INFO]: <Hqdes> mumma says hi
+[20:12:23] [Server thread/INFO]: artemiswar15 has made the advancement [We Need to Go Deeper]
+[20:13:29] [Server thread/ERROR]: Could not pass event BlockBreakEvent to CrisTreeCapitator v6.4.4
 org.bukkit.event.EventException: null
 	at com.destroystokyo.paper.event.executor.MethodHandleEventExecutor.execute(MethodHandleEventExecutor.java:37) ~[patched_1.12.2.jar:git-Paper-1620]
 	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:78) ~[patched_1.12.2.jar:git-Paper-1620]
 	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:62) ~[patched_1.12.2.jar:git-Paper-1620]
 	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:513) ~[patched_1.12.2.jar:git-Paper-1620]
 	at net.minecraft.server.v1_12_R1.PlayerInteractManager.breakBlock(PlayerInteractManager.java:322) ~[patched_1.12.2.jar:git-Paper-1620]
-	at net.minecraft.server.v1_12_R1.PlayerInteractManager.a(PlayerInteractManager.java:124) ~[patched_1.12.2.jar:git-Paper-1620]
-	at net.minecraft.server.v1_12_R1.PlayerConnection.a(PlayerConnection.java:934) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerInteractManager.a(PlayerInteractManager.java:221) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerConnection.a(PlayerConnection.java:948) ~[patched_1.12.2.jar:git-Paper-1620]
 	at net.minecraft.server.v1_12_R1.PacketPlayInBlockDig.a(SourceFile:40) ~[patched_1.12.2.jar:git-Paper-1620]
 	at net.minecraft.server.v1_12_R1.PacketPlayInBlockDig.a(SourceFile:10) ~[patched_1.12.2.jar:git-Paper-1620]
 	at net.minecraft.server.v1_12_R1.PlayerConnectionUtils.lambda$ensureMainThread$0(PlayerConnectionUtils.java:14) ~[patched_1.12.2.jar:git-Paper-1620]
@@ -382,15 +614,15 @@ Caused by: java.lang.NoSuchMethodError: 'org.bukkit.block.data.BlockData org.buk
 	at main.TreeCapitator.onBlockBreak(TreeCapitator.java:362) ~[?:?]
 	at com.destroystokyo.paper.event.executor.MethodHandleEventExecutor.execute(MethodHandleEventExecutor.java:35) ~[patched_1.12.2.jar:git-Paper-1620]
 	... 17 more
-[13:23:55] [Server thread/ERROR]: Could not pass event BlockBreakEvent to CrisTreeCapitator v6.4.4
+[20:13:29] [Server thread/ERROR]: Could not pass event BlockBreakEvent to CrisTreeCapitator v6.4.4
 org.bukkit.event.EventException: null
 	at com.destroystokyo.paper.event.executor.MethodHandleEventExecutor.execute(MethodHandleEventExecutor.java:37) ~[patched_1.12.2.jar:git-Paper-1620]
 	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:78) ~[patched_1.12.2.jar:git-Paper-1620]
 	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:62) ~[patched_1.12.2.jar:git-Paper-1620]
 	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:513) ~[patched_1.12.2.jar:git-Paper-1620]
 	at net.minecraft.server.v1_12_R1.PlayerInteractManager.breakBlock(PlayerInteractManager.java:322) ~[patched_1.12.2.jar:git-Paper-1620]
-	at net.minecraft.server.v1_12_R1.PlayerInteractManager.a(PlayerInteractManager.java:124) ~[patched_1.12.2.jar:git-Paper-1620]
-	at net.minecraft.server.v1_12_R1.PlayerConnection.a(PlayerConnection.java:934) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerInteractManager.a(PlayerInteractManager.java:221) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerConnection.a(PlayerConnection.java:948) ~[patched_1.12.2.jar:git-Paper-1620]
 	at net.minecraft.server.v1_12_R1.PacketPlayInBlockDig.a(SourceFile:40) ~[patched_1.12.2.jar:git-Paper-1620]
 	at net.minecraft.server.v1_12_R1.PacketPlayInBlockDig.a(SourceFile:10) ~[patched_1.12.2.jar:git-Paper-1620]
 	at net.minecraft.server.v1_12_R1.PlayerConnectionUtils.lambda$ensureMainThread$0(PlayerConnectionUtils.java:14) ~[patched_1.12.2.jar:git-Paper-1620]
@@ -406,15 +638,15 @@ Caused by: java.lang.NoSuchMethodError: 'org.bukkit.block.data.BlockData org.buk
 	at main.TreeCapitator.onBlockBreak(TreeCapitator.java:362) ~[?:?]
 	at com.destroystokyo.paper.event.executor.MethodHandleEventExecutor.execute(MethodHandleEventExecutor.java:35) ~[patched_1.12.2.jar:git-Paper-1620]
 	... 17 more
-[13:24:00] [Server thread/ERROR]: Could not pass event BlockBreakEvent to CrisTreeCapitator v6.4.4
+[20:13:30] [Server thread/ERROR]: Could not pass event BlockBreakEvent to CrisTreeCapitator v6.4.4
 org.bukkit.event.EventException: null
 	at com.destroystokyo.paper.event.executor.MethodHandleEventExecutor.execute(MethodHandleEventExecutor.java:37) ~[patched_1.12.2.jar:git-Paper-1620]
 	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:78) ~[patched_1.12.2.jar:git-Paper-1620]
 	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:62) ~[patched_1.12.2.jar:git-Paper-1620]
 	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:513) ~[patched_1.12.2.jar:git-Paper-1620]
 	at net.minecraft.server.v1_12_R1.PlayerInteractManager.breakBlock(PlayerInteractManager.java:322) ~[patched_1.12.2.jar:git-Paper-1620]
-	at net.minecraft.server.v1_12_R1.PlayerInteractManager.a(PlayerInteractManager.java:124) ~[patched_1.12.2.jar:git-Paper-1620]
-	at net.minecraft.server.v1_12_R1.PlayerConnection.a(PlayerConnection.java:934) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerInteractManager.a(PlayerInteractManager.java:221) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerConnection.a(PlayerConnection.java:948) ~[patched_1.12.2.jar:git-Paper-1620]
 	at net.minecraft.server.v1_12_R1.PacketPlayInBlockDig.a(SourceFile:40) ~[patched_1.12.2.jar:git-Paper-1620]
 	at net.minecraft.server.v1_12_R1.PacketPlayInBlockDig.a(SourceFile:10) ~[patched_1.12.2.jar:git-Paper-1620]
 	at net.minecraft.server.v1_12_R1.PlayerConnectionUtils.lambda$ensureMainThread$0(PlayerConnectionUtils.java:14) ~[patched_1.12.2.jar:git-Paper-1620]
@@ -430,15 +662,15 @@ Caused by: java.lang.NoSuchMethodError: 'org.bukkit.block.data.BlockData org.buk
 	at main.TreeCapitator.onBlockBreak(TreeCapitator.java:362) ~[?:?]
 	at com.destroystokyo.paper.event.executor.MethodHandleEventExecutor.execute(MethodHandleEventExecutor.java:35) ~[patched_1.12.2.jar:git-Paper-1620]
 	... 17 more
-[13:24:01] [Server thread/ERROR]: Could not pass event BlockBreakEvent to CrisTreeCapitator v6.4.4
+[20:13:30] [Server thread/ERROR]: Could not pass event BlockBreakEvent to CrisTreeCapitator v6.4.4
 org.bukkit.event.EventException: null
 	at com.destroystokyo.paper.event.executor.MethodHandleEventExecutor.execute(MethodHandleEventExecutor.java:37) ~[patched_1.12.2.jar:git-Paper-1620]
 	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:78) ~[patched_1.12.2.jar:git-Paper-1620]
 	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:62) ~[patched_1.12.2.jar:git-Paper-1620]
 	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:513) ~[patched_1.12.2.jar:git-Paper-1620]
 	at net.minecraft.server.v1_12_R1.PlayerInteractManager.breakBlock(PlayerInteractManager.java:322) ~[patched_1.12.2.jar:git-Paper-1620]
-	at net.minecraft.server.v1_12_R1.PlayerInteractManager.a(PlayerInteractManager.java:124) ~[patched_1.12.2.jar:git-Paper-1620]
-	at net.minecraft.server.v1_12_R1.PlayerConnection.a(PlayerConnection.java:934) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerInteractManager.a(PlayerInteractManager.java:221) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerConnection.a(PlayerConnection.java:948) ~[patched_1.12.2.jar:git-Paper-1620]
 	at net.minecraft.server.v1_12_R1.PacketPlayInBlockDig.a(SourceFile:40) ~[patched_1.12.2.jar:git-Paper-1620]
 	at net.minecraft.server.v1_12_R1.PacketPlayInBlockDig.a(SourceFile:10) ~[patched_1.12.2.jar:git-Paper-1620]
 	at net.minecraft.server.v1_12_R1.PlayerConnectionUtils.lambda$ensureMainThread$0(PlayerConnectionUtils.java:14) ~[patched_1.12.2.jar:git-Paper-1620]
@@ -454,15 +686,15 @@ Caused by: java.lang.NoSuchMethodError: 'org.bukkit.block.data.BlockData org.buk
 	at main.TreeCapitator.onBlockBreak(TreeCapitator.java:362) ~[?:?]
 	at com.destroystokyo.paper.event.executor.MethodHandleEventExecutor.execute(MethodHandleEventExecutor.java:35) ~[patched_1.12.2.jar:git-Paper-1620]
 	... 17 more
-[13:24:02] [Server thread/ERROR]: Could not pass event BlockBreakEvent to CrisTreeCapitator v6.4.4
+[20:13:30] [Server thread/ERROR]: Could not pass event BlockBreakEvent to CrisTreeCapitator v6.4.4
 org.bukkit.event.EventException: null
 	at com.destroystokyo.paper.event.executor.MethodHandleEventExecutor.execute(MethodHandleEventExecutor.java:37) ~[patched_1.12.2.jar:git-Paper-1620]
 	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:78) ~[patched_1.12.2.jar:git-Paper-1620]
 	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:62) ~[patched_1.12.2.jar:git-Paper-1620]
 	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:513) ~[patched_1.12.2.jar:git-Paper-1620]
 	at net.minecraft.server.v1_12_R1.PlayerInteractManager.breakBlock(PlayerInteractManager.java:322) ~[patched_1.12.2.jar:git-Paper-1620]
-	at net.minecraft.server.v1_12_R1.PlayerInteractManager.a(PlayerInteractManager.java:124) ~[patched_1.12.2.jar:git-Paper-1620]
-	at net.minecraft.server.v1_12_R1.PlayerConnection.a(PlayerConnection.java:934) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerInteractManager.a(PlayerInteractManager.java:221) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerConnection.a(PlayerConnection.java:948) ~[patched_1.12.2.jar:git-Paper-1620]
 	at net.minecraft.server.v1_12_R1.PacketPlayInBlockDig.a(SourceFile:40) ~[patched_1.12.2.jar:git-Paper-1620]
 	at net.minecraft.server.v1_12_R1.PacketPlayInBlockDig.a(SourceFile:10) ~[patched_1.12.2.jar:git-Paper-1620]
 	at net.minecraft.server.v1_12_R1.PlayerConnectionUtils.lambda$ensureMainThread$0(PlayerConnectionUtils.java:14) ~[patched_1.12.2.jar:git-Paper-1620]
@@ -478,15 +710,15 @@ Caused by: java.lang.NoSuchMethodError: 'org.bukkit.block.data.BlockData org.buk
 	at main.TreeCapitator.onBlockBreak(TreeCapitator.java:362) ~[?:?]
 	at com.destroystokyo.paper.event.executor.MethodHandleEventExecutor.execute(MethodHandleEventExecutor.java:35) ~[patched_1.12.2.jar:git-Paper-1620]
 	... 17 more
-[13:24:04] [Server thread/ERROR]: Could not pass event BlockBreakEvent to CrisTreeCapitator v6.4.4
+[20:13:31] [Server thread/ERROR]: Could not pass event BlockBreakEvent to CrisTreeCapitator v6.4.4
 org.bukkit.event.EventException: null
 	at com.destroystokyo.paper.event.executor.MethodHandleEventExecutor.execute(MethodHandleEventExecutor.java:37) ~[patched_1.12.2.jar:git-Paper-1620]
 	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:78) ~[patched_1.12.2.jar:git-Paper-1620]
 	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:62) ~[patched_1.12.2.jar:git-Paper-1620]
 	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:513) ~[patched_1.12.2.jar:git-Paper-1620]
 	at net.minecraft.server.v1_12_R1.PlayerInteractManager.breakBlock(PlayerInteractManager.java:322) ~[patched_1.12.2.jar:git-Paper-1620]
-	at net.minecraft.server.v1_12_R1.PlayerInteractManager.a(PlayerInteractManager.java:124) ~[patched_1.12.2.jar:git-Paper-1620]
-	at net.minecraft.server.v1_12_R1.PlayerConnection.a(PlayerConnection.java:934) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerInteractManager.a(PlayerInteractManager.java:221) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerConnection.a(PlayerConnection.java:948) ~[patched_1.12.2.jar:git-Paper-1620]
 	at net.minecraft.server.v1_12_R1.PacketPlayInBlockDig.a(SourceFile:40) ~[patched_1.12.2.jar:git-Paper-1620]
 	at net.minecraft.server.v1_12_R1.PacketPlayInBlockDig.a(SourceFile:10) ~[patched_1.12.2.jar:git-Paper-1620]
 	at net.minecraft.server.v1_12_R1.PlayerConnectionUtils.lambda$ensureMainThread$0(PlayerConnectionUtils.java:14) ~[patched_1.12.2.jar:git-Paper-1620]
@@ -502,15 +734,15 @@ Caused by: java.lang.NoSuchMethodError: 'org.bukkit.block.data.BlockData org.buk
 	at main.TreeCapitator.onBlockBreak(TreeCapitator.java:362) ~[?:?]
 	at com.destroystokyo.paper.event.executor.MethodHandleEventExecutor.execute(MethodHandleEventExecutor.java:35) ~[patched_1.12.2.jar:git-Paper-1620]
 	... 17 more
-[13:24:05] [Server thread/ERROR]: Could not pass event BlockBreakEvent to CrisTreeCapitator v6.4.4
+[20:13:31] [Server thread/ERROR]: Could not pass event BlockBreakEvent to CrisTreeCapitator v6.4.4
 org.bukkit.event.EventException: null
 	at com.destroystokyo.paper.event.executor.MethodHandleEventExecutor.execute(MethodHandleEventExecutor.java:37) ~[patched_1.12.2.jar:git-Paper-1620]
 	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:78) ~[patched_1.12.2.jar:git-Paper-1620]
 	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:62) ~[patched_1.12.2.jar:git-Paper-1620]
 	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:513) ~[patched_1.12.2.jar:git-Paper-1620]
 	at net.minecraft.server.v1_12_R1.PlayerInteractManager.breakBlock(PlayerInteractManager.java:322) ~[patched_1.12.2.jar:git-Paper-1620]
-	at net.minecraft.server.v1_12_R1.PlayerInteractManager.a(PlayerInteractManager.java:124) ~[patched_1.12.2.jar:git-Paper-1620]
-	at net.minecraft.server.v1_12_R1.PlayerConnection.a(PlayerConnection.java:934) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerInteractManager.a(PlayerInteractManager.java:221) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerConnection.a(PlayerConnection.java:948) ~[patched_1.12.2.jar:git-Paper-1620]
 	at net.minecraft.server.v1_12_R1.PacketPlayInBlockDig.a(SourceFile:40) ~[patched_1.12.2.jar:git-Paper-1620]
 	at net.minecraft.server.v1_12_R1.PacketPlayInBlockDig.a(SourceFile:10) ~[patched_1.12.2.jar:git-Paper-1620]
 	at net.minecraft.server.v1_12_R1.PlayerConnectionUtils.lambda$ensureMainThread$0(PlayerConnectionUtils.java:14) ~[patched_1.12.2.jar:git-Paper-1620]
@@ -526,15 +758,15 @@ Caused by: java.lang.NoSuchMethodError: 'org.bukkit.block.data.BlockData org.buk
 	at main.TreeCapitator.onBlockBreak(TreeCapitator.java:362) ~[?:?]
 	at com.destroystokyo.paper.event.executor.MethodHandleEventExecutor.execute(MethodHandleEventExecutor.java:35) ~[patched_1.12.2.jar:git-Paper-1620]
 	... 17 more
-[13:24:08] [Server thread/ERROR]: Could not pass event BlockBreakEvent to CrisTreeCapitator v6.4.4
+[20:13:56] [Server thread/ERROR]: Could not pass event BlockBreakEvent to CrisTreeCapitator v6.4.4
 org.bukkit.event.EventException: null
 	at com.destroystokyo.paper.event.executor.MethodHandleEventExecutor.execute(MethodHandleEventExecutor.java:37) ~[patched_1.12.2.jar:git-Paper-1620]
 	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:78) ~[patched_1.12.2.jar:git-Paper-1620]
 	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:62) ~[patched_1.12.2.jar:git-Paper-1620]
 	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:513) ~[patched_1.12.2.jar:git-Paper-1620]
 	at net.minecraft.server.v1_12_R1.PlayerInteractManager.breakBlock(PlayerInteractManager.java:322) ~[patched_1.12.2.jar:git-Paper-1620]
-	at net.minecraft.server.v1_12_R1.PlayerInteractManager.a(PlayerInteractManager.java:124) ~[patched_1.12.2.jar:git-Paper-1620]
-	at net.minecraft.server.v1_12_R1.PlayerConnection.a(PlayerConnection.java:934) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerInteractManager.a(PlayerInteractManager.java:221) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerConnection.a(PlayerConnection.java:948) ~[patched_1.12.2.jar:git-Paper-1620]
 	at net.minecraft.server.v1_12_R1.PacketPlayInBlockDig.a(SourceFile:40) ~[patched_1.12.2.jar:git-Paper-1620]
 	at net.minecraft.server.v1_12_R1.PacketPlayInBlockDig.a(SourceFile:10) ~[patched_1.12.2.jar:git-Paper-1620]
 	at net.minecraft.server.v1_12_R1.PlayerConnectionUtils.lambda$ensureMainThread$0(PlayerConnectionUtils.java:14) ~[patched_1.12.2.jar:git-Paper-1620]
@@ -550,15 +782,17 @@ Caused by: java.lang.NoSuchMethodError: 'org.bukkit.block.data.BlockData org.buk
 	at main.TreeCapitator.onBlockBreak(TreeCapitator.java:362) ~[?:?]
 	at com.destroystokyo.paper.event.executor.MethodHandleEventExecutor.execute(MethodHandleEventExecutor.java:35) ~[patched_1.12.2.jar:git-Paper-1620]
 	... 17 more
-[13:24:09] [Server thread/ERROR]: Could not pass event BlockBreakEvent to CrisTreeCapitator v6.4.4
+[20:14:05] [Server thread/INFO]: Hqdes lost connection: Disconnected
+[20:14:05] [Server thread/INFO]: Hqdes left the game
+[20:14:25] [Server thread/ERROR]: Could not pass event BlockBreakEvent to CrisTreeCapitator v6.4.4
 org.bukkit.event.EventException: null
 	at com.destroystokyo.paper.event.executor.MethodHandleEventExecutor.execute(MethodHandleEventExecutor.java:37) ~[patched_1.12.2.jar:git-Paper-1620]
 	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:78) ~[patched_1.12.2.jar:git-Paper-1620]
 	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:62) ~[patched_1.12.2.jar:git-Paper-1620]
 	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:513) ~[patched_1.12.2.jar:git-Paper-1620]
 	at net.minecraft.server.v1_12_R1.PlayerInteractManager.breakBlock(PlayerInteractManager.java:322) ~[patched_1.12.2.jar:git-Paper-1620]
-	at net.minecraft.server.v1_12_R1.PlayerInteractManager.a(PlayerInteractManager.java:124) ~[patched_1.12.2.jar:git-Paper-1620]
-	at net.minecraft.server.v1_12_R1.PlayerConnection.a(PlayerConnection.java:934) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerInteractManager.a(PlayerInteractManager.java:221) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerConnection.a(PlayerConnection.java:948) ~[patched_1.12.2.jar:git-Paper-1620]
 	at net.minecraft.server.v1_12_R1.PacketPlayInBlockDig.a(SourceFile:40) ~[patched_1.12.2.jar:git-Paper-1620]
 	at net.minecraft.server.v1_12_R1.PacketPlayInBlockDig.a(SourceFile:10) ~[patched_1.12.2.jar:git-Paper-1620]
 	at net.minecraft.server.v1_12_R1.PlayerConnectionUtils.lambda$ensureMainThread$0(PlayerConnectionUtils.java:14) ~[patched_1.12.2.jar:git-Paper-1620]
@@ -574,5 +808,349 @@ Caused by: java.lang.NoSuchMethodError: 'org.bukkit.block.data.BlockData org.buk
 	at main.TreeCapitator.onBlockBreak(TreeCapitator.java:362) ~[?:?]
 	at com.destroystokyo.paper.event.executor.MethodHandleEventExecutor.execute(MethodHandleEventExecutor.java:35) ~[patched_1.12.2.jar:git-Paper-1620]
 	... 17 more
-[13:24:11] [Server thread/INFO]: SERVER lost connection: Disconnected
-[13:24:11] [Server thread/INFO]: SERVER left the game
+[20:14:26] [Server thread/ERROR]: Could not pass event BlockBreakEvent to CrisTreeCapitator v6.4.4
+org.bukkit.event.EventException: null
+	at com.destroystokyo.paper.event.executor.MethodHandleEventExecutor.execute(MethodHandleEventExecutor.java:37) ~[patched_1.12.2.jar:git-Paper-1620]
+	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:78) ~[patched_1.12.2.jar:git-Paper-1620]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:62) ~[patched_1.12.2.jar:git-Paper-1620]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:513) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerInteractManager.breakBlock(PlayerInteractManager.java:322) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerInteractManager.a(PlayerInteractManager.java:221) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerConnection.a(PlayerConnection.java:948) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PacketPlayInBlockDig.a(SourceFile:40) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PacketPlayInBlockDig.a(SourceFile:10) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerConnectionUtils.lambda$ensureMainThread$0(PlayerConnectionUtils.java:14) ~[patched_1.12.2.jar:git-Paper-1620]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Unknown Source) ~[?:?]
+	at java.util.concurrent.FutureTask.run(Unknown Source) ~[?:?]
+	at net.minecraft.server.v1_12_R1.SystemUtils.a(SourceFile:46) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.D(MinecraftServer.java:850) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.DedicatedServer.D(DedicatedServer.java:423) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.C(MinecraftServer.java:774) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.run(MinecraftServer.java:666) ~[patched_1.12.2.jar:git-Paper-1620]
+	at java.lang.Thread.run(Unknown Source) [?:?]
+Caused by: java.lang.NoSuchMethodError: 'org.bukkit.block.data.BlockData org.bukkit.block.Block.getBlockData()'
+	at main.TreeCapitator.onBlockBreak(TreeCapitator.java:362) ~[?:?]
+	at com.destroystokyo.paper.event.executor.MethodHandleEventExecutor.execute(MethodHandleEventExecutor.java:35) ~[patched_1.12.2.jar:git-Paper-1620]
+	... 17 more
+[20:14:26] [Server thread/ERROR]: Could not pass event BlockBreakEvent to CrisTreeCapitator v6.4.4
+org.bukkit.event.EventException: null
+	at com.destroystokyo.paper.event.executor.MethodHandleEventExecutor.execute(MethodHandleEventExecutor.java:37) ~[patched_1.12.2.jar:git-Paper-1620]
+	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:78) ~[patched_1.12.2.jar:git-Paper-1620]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:62) ~[patched_1.12.2.jar:git-Paper-1620]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:513) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerInteractManager.breakBlock(PlayerInteractManager.java:322) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerInteractManager.a(PlayerInteractManager.java:221) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerConnection.a(PlayerConnection.java:948) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PacketPlayInBlockDig.a(SourceFile:40) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PacketPlayInBlockDig.a(SourceFile:10) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerConnectionUtils.lambda$ensureMainThread$0(PlayerConnectionUtils.java:14) ~[patched_1.12.2.jar:git-Paper-1620]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Unknown Source) ~[?:?]
+	at java.util.concurrent.FutureTask.run(Unknown Source) ~[?:?]
+	at net.minecraft.server.v1_12_R1.SystemUtils.a(SourceFile:46) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.D(MinecraftServer.java:850) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.DedicatedServer.D(DedicatedServer.java:423) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.C(MinecraftServer.java:774) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.run(MinecraftServer.java:666) ~[patched_1.12.2.jar:git-Paper-1620]
+	at java.lang.Thread.run(Unknown Source) [?:?]
+Caused by: java.lang.NoSuchMethodError: 'org.bukkit.block.data.BlockData org.bukkit.block.Block.getBlockData()'
+	at main.TreeCapitator.onBlockBreak(TreeCapitator.java:362) ~[?:?]
+	at com.destroystokyo.paper.event.executor.MethodHandleEventExecutor.execute(MethodHandleEventExecutor.java:35) ~[patched_1.12.2.jar:git-Paper-1620]
+	... 17 more
+[20:14:27] [Server thread/ERROR]: Could not pass event BlockBreakEvent to CrisTreeCapitator v6.4.4
+org.bukkit.event.EventException: null
+	at com.destroystokyo.paper.event.executor.MethodHandleEventExecutor.execute(MethodHandleEventExecutor.java:37) ~[patched_1.12.2.jar:git-Paper-1620]
+	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:78) ~[patched_1.12.2.jar:git-Paper-1620]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:62) ~[patched_1.12.2.jar:git-Paper-1620]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:513) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerInteractManager.breakBlock(PlayerInteractManager.java:322) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerInteractManager.a(PlayerInteractManager.java:221) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerConnection.a(PlayerConnection.java:948) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PacketPlayInBlockDig.a(SourceFile:40) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PacketPlayInBlockDig.a(SourceFile:10) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerConnectionUtils.lambda$ensureMainThread$0(PlayerConnectionUtils.java:14) ~[patched_1.12.2.jar:git-Paper-1620]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Unknown Source) ~[?:?]
+	at java.util.concurrent.FutureTask.run(Unknown Source) ~[?:?]
+	at net.minecraft.server.v1_12_R1.SystemUtils.a(SourceFile:46) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.D(MinecraftServer.java:850) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.DedicatedServer.D(DedicatedServer.java:423) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.C(MinecraftServer.java:774) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.run(MinecraftServer.java:666) ~[patched_1.12.2.jar:git-Paper-1620]
+	at java.lang.Thread.run(Unknown Source) [?:?]
+Caused by: java.lang.NoSuchMethodError: 'org.bukkit.block.data.BlockData org.bukkit.block.Block.getBlockData()'
+	at main.TreeCapitator.onBlockBreak(TreeCapitator.java:362) ~[?:?]
+	at com.destroystokyo.paper.event.executor.MethodHandleEventExecutor.execute(MethodHandleEventExecutor.java:35) ~[patched_1.12.2.jar:git-Paper-1620]
+	... 17 more
+[20:16:10] [Server thread/INFO]: artemiswar15 has made the advancement [Acquire Hardware]
+[20:17:15] [Server thread/INFO]: artemiswar15 fell from a high place
+[20:17:35] [Server thread/INFO]: artemiswar15 issued server command: /back
+[20:20:13] [Server thread/INFO]: artemiswar15 has made the advancement [Monster Hunter]
+[20:23:09] [Server thread/ERROR]: Could not pass event BlockBreakEvent to CrisTreeCapitator v6.4.4
+org.bukkit.event.EventException: null
+	at com.destroystokyo.paper.event.executor.MethodHandleEventExecutor.execute(MethodHandleEventExecutor.java:37) ~[patched_1.12.2.jar:git-Paper-1620]
+	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:78) ~[patched_1.12.2.jar:git-Paper-1620]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:62) ~[patched_1.12.2.jar:git-Paper-1620]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:513) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerInteractManager.breakBlock(PlayerInteractManager.java:322) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerInteractManager.a(PlayerInteractManager.java:221) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerConnection.a(PlayerConnection.java:948) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PacketPlayInBlockDig.a(SourceFile:40) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PacketPlayInBlockDig.a(SourceFile:10) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerConnectionUtils.lambda$ensureMainThread$0(PlayerConnectionUtils.java:14) ~[patched_1.12.2.jar:git-Paper-1620]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Unknown Source) ~[?:?]
+	at java.util.concurrent.FutureTask.run(Unknown Source) ~[?:?]
+	at net.minecraft.server.v1_12_R1.SystemUtils.a(SourceFile:46) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.D(MinecraftServer.java:850) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.DedicatedServer.D(DedicatedServer.java:423) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.C(MinecraftServer.java:774) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.run(MinecraftServer.java:666) ~[patched_1.12.2.jar:git-Paper-1620]
+	at java.lang.Thread.run(Unknown Source) [?:?]
+Caused by: java.lang.NoSuchMethodError: 'org.bukkit.block.data.BlockData org.bukkit.block.Block.getBlockData()'
+	at main.TreeCapitator.onBlockBreak(TreeCapitator.java:362) ~[?:?]
+	at com.destroystokyo.paper.event.executor.MethodHandleEventExecutor.execute(MethodHandleEventExecutor.java:35) ~[patched_1.12.2.jar:git-Paper-1620]
+	... 17 more
+[20:23:15] [Server thread/ERROR]: Could not pass event BlockBreakEvent to CrisTreeCapitator v6.4.4
+org.bukkit.event.EventException: null
+	at com.destroystokyo.paper.event.executor.MethodHandleEventExecutor.execute(MethodHandleEventExecutor.java:37) ~[patched_1.12.2.jar:git-Paper-1620]
+	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:78) ~[patched_1.12.2.jar:git-Paper-1620]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:62) ~[patched_1.12.2.jar:git-Paper-1620]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:513) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerInteractManager.breakBlock(PlayerInteractManager.java:322) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerInteractManager.a(PlayerInteractManager.java:221) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerConnection.a(PlayerConnection.java:948) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PacketPlayInBlockDig.a(SourceFile:40) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PacketPlayInBlockDig.a(SourceFile:10) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerConnectionUtils.lambda$ensureMainThread$0(PlayerConnectionUtils.java:14) ~[patched_1.12.2.jar:git-Paper-1620]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Unknown Source) ~[?:?]
+	at java.util.concurrent.FutureTask.run(Unknown Source) ~[?:?]
+	at net.minecraft.server.v1_12_R1.SystemUtils.a(SourceFile:46) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.D(MinecraftServer.java:850) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.DedicatedServer.D(DedicatedServer.java:423) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.C(MinecraftServer.java:774) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.run(MinecraftServer.java:666) ~[patched_1.12.2.jar:git-Paper-1620]
+	at java.lang.Thread.run(Unknown Source) [?:?]
+Caused by: java.lang.NoSuchMethodError: 'org.bukkit.block.data.BlockData org.bukkit.block.Block.getBlockData()'
+	at main.TreeCapitator.onBlockBreak(TreeCapitator.java:362) ~[?:?]
+	at com.destroystokyo.paper.event.executor.MethodHandleEventExecutor.execute(MethodHandleEventExecutor.java:35) ~[patched_1.12.2.jar:git-Paper-1620]
+	... 17 more
+[20:23:31] [Server thread/ERROR]: Could not pass event BlockBreakEvent to CrisTreeCapitator v6.4.4
+org.bukkit.event.EventException: null
+	at com.destroystokyo.paper.event.executor.MethodHandleEventExecutor.execute(MethodHandleEventExecutor.java:37) ~[patched_1.12.2.jar:git-Paper-1620]
+	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:78) ~[patched_1.12.2.jar:git-Paper-1620]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:62) ~[patched_1.12.2.jar:git-Paper-1620]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:513) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerInteractManager.breakBlock(PlayerInteractManager.java:322) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerInteractManager.a(PlayerInteractManager.java:221) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerConnection.a(PlayerConnection.java:948) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PacketPlayInBlockDig.a(SourceFile:40) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PacketPlayInBlockDig.a(SourceFile:10) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerConnectionUtils.lambda$ensureMainThread$0(PlayerConnectionUtils.java:14) ~[patched_1.12.2.jar:git-Paper-1620]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Unknown Source) ~[?:?]
+	at java.util.concurrent.FutureTask.run(Unknown Source) ~[?:?]
+	at net.minecraft.server.v1_12_R1.SystemUtils.a(SourceFile:46) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.D(MinecraftServer.java:850) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.DedicatedServer.D(DedicatedServer.java:423) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.C(MinecraftServer.java:774) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.run(MinecraftServer.java:666) ~[patched_1.12.2.jar:git-Paper-1620]
+	at java.lang.Thread.run(Unknown Source) [?:?]
+Caused by: java.lang.NoSuchMethodError: 'org.bukkit.block.data.BlockData org.bukkit.block.Block.getBlockData()'
+	at main.TreeCapitator.onBlockBreak(TreeCapitator.java:362) ~[?:?]
+	at com.destroystokyo.paper.event.executor.MethodHandleEventExecutor.execute(MethodHandleEventExecutor.java:35) ~[patched_1.12.2.jar:git-Paper-1620]
+	... 17 more
+[20:23:32] [Server thread/ERROR]: Could not pass event BlockBreakEvent to CrisTreeCapitator v6.4.4
+org.bukkit.event.EventException: null
+	at com.destroystokyo.paper.event.executor.MethodHandleEventExecutor.execute(MethodHandleEventExecutor.java:37) ~[patched_1.12.2.jar:git-Paper-1620]
+	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:78) ~[patched_1.12.2.jar:git-Paper-1620]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:62) ~[patched_1.12.2.jar:git-Paper-1620]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:513) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerInteractManager.breakBlock(PlayerInteractManager.java:322) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerInteractManager.a(PlayerInteractManager.java:221) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerConnection.a(PlayerConnection.java:948) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PacketPlayInBlockDig.a(SourceFile:40) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PacketPlayInBlockDig.a(SourceFile:10) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerConnectionUtils.lambda$ensureMainThread$0(PlayerConnectionUtils.java:14) ~[patched_1.12.2.jar:git-Paper-1620]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Unknown Source) ~[?:?]
+	at java.util.concurrent.FutureTask.run(Unknown Source) ~[?:?]
+	at net.minecraft.server.v1_12_R1.SystemUtils.a(SourceFile:46) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.D(MinecraftServer.java:850) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.DedicatedServer.D(DedicatedServer.java:423) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.C(MinecraftServer.java:774) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.run(MinecraftServer.java:666) ~[patched_1.12.2.jar:git-Paper-1620]
+	at java.lang.Thread.run(Unknown Source) [?:?]
+Caused by: java.lang.NoSuchMethodError: 'org.bukkit.block.data.BlockData org.bukkit.block.Block.getBlockData()'
+	at main.TreeCapitator.onBlockBreak(TreeCapitator.java:362) ~[?:?]
+	at com.destroystokyo.paper.event.executor.MethodHandleEventExecutor.execute(MethodHandleEventExecutor.java:35) ~[patched_1.12.2.jar:git-Paper-1620]
+	... 17 more
+[20:23:34] [Server thread/ERROR]: Could not pass event BlockBreakEvent to CrisTreeCapitator v6.4.4
+org.bukkit.event.EventException: null
+	at com.destroystokyo.paper.event.executor.MethodHandleEventExecutor.execute(MethodHandleEventExecutor.java:37) ~[patched_1.12.2.jar:git-Paper-1620]
+	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:78) ~[patched_1.12.2.jar:git-Paper-1620]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:62) ~[patched_1.12.2.jar:git-Paper-1620]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:513) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerInteractManager.breakBlock(PlayerInteractManager.java:322) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerInteractManager.a(PlayerInteractManager.java:221) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerConnection.a(PlayerConnection.java:948) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PacketPlayInBlockDig.a(SourceFile:40) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PacketPlayInBlockDig.a(SourceFile:10) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerConnectionUtils.lambda$ensureMainThread$0(PlayerConnectionUtils.java:14) ~[patched_1.12.2.jar:git-Paper-1620]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Unknown Source) ~[?:?]
+	at java.util.concurrent.FutureTask.run(Unknown Source) ~[?:?]
+	at net.minecraft.server.v1_12_R1.SystemUtils.a(SourceFile:46) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.D(MinecraftServer.java:850) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.DedicatedServer.D(DedicatedServer.java:423) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.C(MinecraftServer.java:774) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.run(MinecraftServer.java:666) ~[patched_1.12.2.jar:git-Paper-1620]
+	at java.lang.Thread.run(Unknown Source) [?:?]
+Caused by: java.lang.NoSuchMethodError: 'org.bukkit.block.data.BlockData org.bukkit.block.Block.getBlockData()'
+	at main.TreeCapitator.onBlockBreak(TreeCapitator.java:362) ~[?:?]
+	at com.destroystokyo.paper.event.executor.MethodHandleEventExecutor.execute(MethodHandleEventExecutor.java:35) ~[patched_1.12.2.jar:git-Paper-1620]
+	... 17 more
+[20:23:35] [Server thread/ERROR]: Could not pass event BlockBreakEvent to CrisTreeCapitator v6.4.4
+org.bukkit.event.EventException: null
+	at com.destroystokyo.paper.event.executor.MethodHandleEventExecutor.execute(MethodHandleEventExecutor.java:37) ~[patched_1.12.2.jar:git-Paper-1620]
+	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:78) ~[patched_1.12.2.jar:git-Paper-1620]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:62) ~[patched_1.12.2.jar:git-Paper-1620]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:513) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerInteractManager.breakBlock(PlayerInteractManager.java:322) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerInteractManager.a(PlayerInteractManager.java:221) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerConnection.a(PlayerConnection.java:948) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PacketPlayInBlockDig.a(SourceFile:40) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PacketPlayInBlockDig.a(SourceFile:10) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerConnectionUtils.lambda$ensureMainThread$0(PlayerConnectionUtils.java:14) ~[patched_1.12.2.jar:git-Paper-1620]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Unknown Source) ~[?:?]
+	at java.util.concurrent.FutureTask.run(Unknown Source) ~[?:?]
+	at net.minecraft.server.v1_12_R1.SystemUtils.a(SourceFile:46) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.D(MinecraftServer.java:850) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.DedicatedServer.D(DedicatedServer.java:423) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.C(MinecraftServer.java:774) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.run(MinecraftServer.java:666) ~[patched_1.12.2.jar:git-Paper-1620]
+	at java.lang.Thread.run(Unknown Source) [?:?]
+Caused by: java.lang.NoSuchMethodError: 'org.bukkit.block.data.BlockData org.bukkit.block.Block.getBlockData()'
+	at main.TreeCapitator.onBlockBreak(TreeCapitator.java:362) ~[?:?]
+	at com.destroystokyo.paper.event.executor.MethodHandleEventExecutor.execute(MethodHandleEventExecutor.java:35) ~[patched_1.12.2.jar:git-Paper-1620]
+	... 17 more
+[20:23:35] [Server thread/ERROR]: Could not pass event BlockBreakEvent to CrisTreeCapitator v6.4.4
+org.bukkit.event.EventException: null
+	at com.destroystokyo.paper.event.executor.MethodHandleEventExecutor.execute(MethodHandleEventExecutor.java:37) ~[patched_1.12.2.jar:git-Paper-1620]
+	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:78) ~[patched_1.12.2.jar:git-Paper-1620]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:62) ~[patched_1.12.2.jar:git-Paper-1620]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:513) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerInteractManager.breakBlock(PlayerInteractManager.java:322) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerInteractManager.a(PlayerInteractManager.java:221) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerConnection.a(PlayerConnection.java:948) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PacketPlayInBlockDig.a(SourceFile:40) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PacketPlayInBlockDig.a(SourceFile:10) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerConnectionUtils.lambda$ensureMainThread$0(PlayerConnectionUtils.java:14) ~[patched_1.12.2.jar:git-Paper-1620]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Unknown Source) ~[?:?]
+	at java.util.concurrent.FutureTask.run(Unknown Source) ~[?:?]
+	at net.minecraft.server.v1_12_R1.SystemUtils.a(SourceFile:46) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.D(MinecraftServer.java:850) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.DedicatedServer.D(DedicatedServer.java:423) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.C(MinecraftServer.java:774) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.run(MinecraftServer.java:666) ~[patched_1.12.2.jar:git-Paper-1620]
+	at java.lang.Thread.run(Unknown Source) [?:?]
+Caused by: java.lang.NoSuchMethodError: 'org.bukkit.block.data.BlockData org.bukkit.block.Block.getBlockData()'
+	at main.TreeCapitator.onBlockBreak(TreeCapitator.java:362) ~[?:?]
+	at com.destroystokyo.paper.event.executor.MethodHandleEventExecutor.execute(MethodHandleEventExecutor.java:35) ~[patched_1.12.2.jar:git-Paper-1620]
+	... 17 more
+[20:23:38] [Server thread/ERROR]: Could not pass event BlockBreakEvent to CrisTreeCapitator v6.4.4
+org.bukkit.event.EventException: null
+	at com.destroystokyo.paper.event.executor.MethodHandleEventExecutor.execute(MethodHandleEventExecutor.java:37) ~[patched_1.12.2.jar:git-Paper-1620]
+	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:78) ~[patched_1.12.2.jar:git-Paper-1620]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:62) ~[patched_1.12.2.jar:git-Paper-1620]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:513) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerInteractManager.breakBlock(PlayerInteractManager.java:322) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerInteractManager.a(PlayerInteractManager.java:221) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerConnection.a(PlayerConnection.java:948) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PacketPlayInBlockDig.a(SourceFile:40) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PacketPlayInBlockDig.a(SourceFile:10) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerConnectionUtils.lambda$ensureMainThread$0(PlayerConnectionUtils.java:14) ~[patched_1.12.2.jar:git-Paper-1620]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Unknown Source) ~[?:?]
+	at java.util.concurrent.FutureTask.run(Unknown Source) ~[?:?]
+	at net.minecraft.server.v1_12_R1.SystemUtils.a(SourceFile:46) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.D(MinecraftServer.java:850) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.DedicatedServer.D(DedicatedServer.java:423) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.C(MinecraftServer.java:774) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.run(MinecraftServer.java:666) ~[patched_1.12.2.jar:git-Paper-1620]
+	at java.lang.Thread.run(Unknown Source) [?:?]
+Caused by: java.lang.NoSuchMethodError: 'org.bukkit.block.data.BlockData org.bukkit.block.Block.getBlockData()'
+	at main.TreeCapitator.onBlockBreak(TreeCapitator.java:362) ~[?:?]
+	at com.destroystokyo.paper.event.executor.MethodHandleEventExecutor.execute(MethodHandleEventExecutor.java:35) ~[patched_1.12.2.jar:git-Paper-1620]
+	... 17 more
+[20:23:39] [Server thread/ERROR]: Could not pass event BlockBreakEvent to CrisTreeCapitator v6.4.4
+org.bukkit.event.EventException: null
+	at com.destroystokyo.paper.event.executor.MethodHandleEventExecutor.execute(MethodHandleEventExecutor.java:37) ~[patched_1.12.2.jar:git-Paper-1620]
+	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:78) ~[patched_1.12.2.jar:git-Paper-1620]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:62) ~[patched_1.12.2.jar:git-Paper-1620]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:513) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerInteractManager.breakBlock(PlayerInteractManager.java:322) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerInteractManager.a(PlayerInteractManager.java:221) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerConnection.a(PlayerConnection.java:948) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PacketPlayInBlockDig.a(SourceFile:40) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PacketPlayInBlockDig.a(SourceFile:10) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerConnectionUtils.lambda$ensureMainThread$0(PlayerConnectionUtils.java:14) ~[patched_1.12.2.jar:git-Paper-1620]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Unknown Source) ~[?:?]
+	at java.util.concurrent.FutureTask.run(Unknown Source) ~[?:?]
+	at net.minecraft.server.v1_12_R1.SystemUtils.a(SourceFile:46) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.D(MinecraftServer.java:850) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.DedicatedServer.D(DedicatedServer.java:423) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.C(MinecraftServer.java:774) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.run(MinecraftServer.java:666) ~[patched_1.12.2.jar:git-Paper-1620]
+	at java.lang.Thread.run(Unknown Source) [?:?]
+Caused by: java.lang.NoSuchMethodError: 'org.bukkit.block.data.BlockData org.bukkit.block.Block.getBlockData()'
+	at main.TreeCapitator.onBlockBreak(TreeCapitator.java:362) ~[?:?]
+	at com.destroystokyo.paper.event.executor.MethodHandleEventExecutor.execute(MethodHandleEventExecutor.java:35) ~[patched_1.12.2.jar:git-Paper-1620]
+	... 17 more
+[20:23:40] [Server thread/ERROR]: Could not pass event BlockBreakEvent to CrisTreeCapitator v6.4.4
+org.bukkit.event.EventException: null
+	at com.destroystokyo.paper.event.executor.MethodHandleEventExecutor.execute(MethodHandleEventExecutor.java:37) ~[patched_1.12.2.jar:git-Paper-1620]
+	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:78) ~[patched_1.12.2.jar:git-Paper-1620]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:62) ~[patched_1.12.2.jar:git-Paper-1620]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:513) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerInteractManager.breakBlock(PlayerInteractManager.java:322) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerInteractManager.a(PlayerInteractManager.java:221) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerConnection.a(PlayerConnection.java:948) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PacketPlayInBlockDig.a(SourceFile:40) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PacketPlayInBlockDig.a(SourceFile:10) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerConnectionUtils.lambda$ensureMainThread$0(PlayerConnectionUtils.java:14) ~[patched_1.12.2.jar:git-Paper-1620]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Unknown Source) ~[?:?]
+	at java.util.concurrent.FutureTask.run(Unknown Source) ~[?:?]
+	at net.minecraft.server.v1_12_R1.SystemUtils.a(SourceFile:46) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.D(MinecraftServer.java:850) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.DedicatedServer.D(DedicatedServer.java:423) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.C(MinecraftServer.java:774) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.run(MinecraftServer.java:666) ~[patched_1.12.2.jar:git-Paper-1620]
+	at java.lang.Thread.run(Unknown Source) [?:?]
+Caused by: java.lang.NoSuchMethodError: 'org.bukkit.block.data.BlockData org.bukkit.block.Block.getBlockData()'
+	at main.TreeCapitator.onBlockBreak(TreeCapitator.java:362) ~[?:?]
+	at com.destroystokyo.paper.event.executor.MethodHandleEventExecutor.execute(MethodHandleEventExecutor.java:35) ~[patched_1.12.2.jar:git-Paper-1620]
+	... 17 more
+[20:23:40] [Server thread/ERROR]: Could not pass event BlockBreakEvent to CrisTreeCapitator v6.4.4
+org.bukkit.event.EventException: null
+	at com.destroystokyo.paper.event.executor.MethodHandleEventExecutor.execute(MethodHandleEventExecutor.java:37) ~[patched_1.12.2.jar:git-Paper-1620]
+	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:78) ~[patched_1.12.2.jar:git-Paper-1620]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:62) ~[patched_1.12.2.jar:git-Paper-1620]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:513) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerInteractManager.breakBlock(PlayerInteractManager.java:322) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerInteractManager.a(PlayerInteractManager.java:221) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerConnection.a(PlayerConnection.java:948) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PacketPlayInBlockDig.a(SourceFile:40) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PacketPlayInBlockDig.a(SourceFile:10) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.PlayerConnectionUtils.lambda$ensureMainThread$0(PlayerConnectionUtils.java:14) ~[patched_1.12.2.jar:git-Paper-1620]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Unknown Source) ~[?:?]
+	at java.util.concurrent.FutureTask.run(Unknown Source) ~[?:?]
+	at net.minecraft.server.v1_12_R1.SystemUtils.a(SourceFile:46) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.D(MinecraftServer.java:850) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.DedicatedServer.D(DedicatedServer.java:423) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.C(MinecraftServer.java:774) ~[patched_1.12.2.jar:git-Paper-1620]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.run(MinecraftServer.java:666) ~[patched_1.12.2.jar:git-Paper-1620]
+	at java.lang.Thread.run(Unknown Source) [?:?]
+Caused by: java.lang.NoSuchMethodError: 'org.bukkit.block.data.BlockData org.bukkit.block.Block.getBlockData()'
+	at main.TreeCapitator.onBlockBreak(TreeCapitator.java:362) ~[?:?]
+	at com.destroystokyo.paper.event.executor.MethodHandleEventExecutor.execute(MethodHandleEventExecutor.java:35) ~[patched_1.12.2.jar:git-Paper-1620]
+	... 17 more
+[20:24:25] [Server thread/INFO]: artemiswar15 lost connection: Disconnected
+[20:24:25] [Server thread/INFO]: artemiswar15 left the game
+[20:38:57] [User Authenticator #6/INFO]: UUID of player Hqdes is e643b88b-b4a6-3cc9-9ad8-75c04c1bb80a
+[20:38:57] [Server thread/INFO]: Hqdes[/0:0:0:0:0:0:0:1%0:43472] logged in with entity id 3466 at ([world]-98.09960262664242, 73.0, 262.8837957898614)
+[20:38:59] [Server thread/INFO]: Hqdes lost connection: Disconnected
+[20:38:59] [Server thread/INFO]: Hqdes left the game

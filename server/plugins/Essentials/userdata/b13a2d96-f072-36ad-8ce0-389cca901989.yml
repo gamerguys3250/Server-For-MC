@@ -1,0 +1,40 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 0:0:0:0:0:0:0:1%0
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1773926246643
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1773927427612
+  login: 1773925710636
+  kits:
+    tools: 1773927355120
+money: '0'
+last-account-name: eddy4sixteen
+lastlocation:
+  world: 62c7a8e9-12fe-4f25-bc80-c44a88e5dbca
+  world-name: world
+  x: 240.0
+  y: 65.0
+  z: 252.0
+  yaw: -32.849998474121094
+  pitch: -64.6500015258789
+logoutlocation:
+  world: 62c7a8e9-12fe-4f25-bc80-c44a88e5dbca
+  world-name: world
+  x: -100.59220145275982
+  y: 72.5625
+  z: 252.35347062995055
+  yaw: 89.865478515625
+  pitch: 88.64999389648438

@@ -1,0 +1,11 @@
+player:
+  info:
+    lastSeenAs: CHICKENJOCKEYaAA
+homes:
+  home:
+    x: -97
+    y: 72
+    z: 236
+    yaw: 98.10112
+    pitch: 23.449972
+    world: world

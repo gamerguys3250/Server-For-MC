@@ -1,0 +1,32 @@
+player:
+  info:
+    lastSeenAs: Hqdes
+homes:
+  home:
+    x: -95
+    y: 72
+    z: 250
+    yaw: -257.4522
+    pitch: 17.107027
+    world: world
+  nether:
+    x: 153
+    y: 59
+    z: 20
+    yaw: 345.18372
+    pitch: -6.3338532
+    world: world_nether
+  nether2:
+    x: 127
+    y: 49
+    z: -185
+    yaw: 260.77173
+    pitch: 27.182539
+    world: world_nether
+  mine:
+    x: -160
+    y: 14
+    z: 278
+    yaw: -26.659922
+    pitch: 27.6157
+    world: world

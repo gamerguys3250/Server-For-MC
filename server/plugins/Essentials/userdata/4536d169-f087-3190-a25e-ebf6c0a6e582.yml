@@ -1,0 +1,47 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 0:0:0:0:0:0:0:1%0
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1773941934620
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1773942221955
+  login: 1773941360165
+money: '0'
+last-account-name: LunaFox1122
+lastlocation:
+  world: 62c7a8e9-12fe-4f25-bc80-c44a88e5dbca
+  world-name: world
+  x: 240.0
+  y: 65.0
+  z: 252.0
+  yaw: -344.40008544921875
+  pitch: -7.350008964538574
+logoutlocation:
+  world: 62c7a8e9-12fe-4f25-bc80-c44a88e5dbca
+  world-name: world
+  x: -92.5
+  y: 89.0
+  z: 203.5
+  yaw: 175.0
+  pitch: 89.0
+homes:
+  home:
+    world: 62c7a8e9-12fe-4f25-bc80-c44a88e5dbca
+    world-name: world
+    x: -92.57589186082166
+    y: 89.0
+    z: 203.5355996577672
+    yaw: 182.09823608398438
+    pitch: 70.94998931884766

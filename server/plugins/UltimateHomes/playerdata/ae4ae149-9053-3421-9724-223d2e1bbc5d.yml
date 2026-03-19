@@ -1,0 +1,25 @@
+player:
+  info:
+    lastSeenAs: Uxeless
+homes:
+  base:
+    x: -103
+    y: 72
+    z: 238
+    yaw: 90.29941
+    pitch: 2.5500696
+    world: world
+  netherroof:
+    x: -1
+    y: 128
+    z: 84
+    yaw: -151.8019
+    pitch: 6.000034
+    world: world_nether
+  nether:
+    x: 328
+    y: 69
+    z: -413
+    yaw: -255.7483
+    pitch: 22.050049
+    world: world_nether

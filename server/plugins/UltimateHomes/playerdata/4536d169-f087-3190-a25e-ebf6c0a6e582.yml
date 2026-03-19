@@ -1,0 +1,11 @@
+player:
+  info:
+    lastSeenAs: LunaFox1122
+homes:
+  heaven:
+    x: -93
+    y: 89
+    z: 203
+    yaw: 175.34772
+    pitch: 89.85
+    world: world
