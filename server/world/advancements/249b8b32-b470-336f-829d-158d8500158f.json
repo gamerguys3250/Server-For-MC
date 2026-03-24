@@ -47,6 +47,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/misc/wheat": {
+    "criteria": {
+      "has_the_recipe": "2026-03-20 13:01:32 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/decorations/white_bed": {
     "criteria": {
       "has_white_wool": "2026-03-18 16:26:45 +0000"
@@ -68,6 +74,12 @@
   "minecraft:recipes/building_blocks/gray_stained_glass": {
     "criteria": {
       "has_glass": "2026-03-19 12:41:58 +0000"
+    },
+    "done": true
+  },
+  "minecraft:nether/root": {
+    "criteria": {
+      "entered_nether": "2026-03-20 14:53:58 +0000"
     },
     "done": true
   },
@@ -110,6 +122,12 @@
   "minecraft:recipes/building_blocks/purple_stained_glass": {
     "criteria": {
       "has_glass": "2026-03-19 12:41:58 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/bread": {
+    "criteria": {
+      "has_wheat": "2026-03-20 13:00:58 +0000"
     },
     "done": true
   },
@@ -267,6 +285,8 @@
     "criteria": {
       "cooked_porkchop": "2026-03-19 15:56:39 +0000",
       "cooked_mutton": "2026-03-18 20:25:24 +0000",
+      "cooked_beef": "2026-03-20 13:06:22 +0000",
+      "baked_potato": "2026-03-20 18:00:49 +0000",
       "golden_carrot": "2026-03-19 18:36:05 +0000",
       "carrot": "2026-03-19 13:59:24 +0000"
     },
@@ -356,6 +376,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/building_blocks/hay_block": {
+    "criteria": {
+      "has_at_least_9_wheat": "2026-03-20 13:01:32 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/combat/iron_helmet": {
     "criteria": {
       "has_iron_ingot": "2026-03-18 20:14:50 +0000"
@@ -407,6 +433,12 @@
   "minecraft:recipes/decorations/iron_bars": {
     "criteria": {
       "has_iron_ingot": "2026-03-18 20:14:50 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/sugar": {
+    "criteria": {
+      "has_reeds": "2026-03-20 12:31:43 +0000"
     },
     "done": true
   },
@@ -512,6 +544,12 @@
     },
     "done": true
   },
+  "minecraft:story/lava_bucket": {
+    "criteria": {
+      "lava_bucket": "2026-03-20 12:26:52 +0000"
+    },
+    "done": true
+  },
   "minecraft:husbandry/root": {
     "criteria": {
       "consumed_item": "2026-03-18 20:25:24 +0000"
@@ -545,6 +583,12 @@
   "minecraft:recipes/building_blocks/green_concrete_powder": {
     "criteria": {
       "has_gravel": "2026-03-18 20:42:15 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/enchanting_table": {
+    "criteria": {
+      "has_obsidian": "2026-03-20 12:40:34 +0000"
     },
     "done": true
   },
@@ -626,6 +670,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/combat/spectral_arrow": {
+    "criteria": {
+      "has_glowstone_dust": "2026-03-20 14:54:21 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/decorations/white_stained_glass_pane": {
     "criteria": {
       "has_glass": "2026-03-19 12:41:58 +0000"
@@ -645,6 +695,12 @@
       "spider": "2026-03-19 11:55:10 +0000"
     },
     "done": false
+  },
+  "minecraft:story/enter_the_nether": {
+    "criteria": {
+      "entered_nether": "2026-03-20 14:53:58 +0000"
+    },
+    "done": true
   },
   "minecraft:recipes/decorations/green_bed_from_white_bed": {
     "criteria": {
@@ -775,6 +831,12 @@
   "minecraft:recipes/misc/cyan_dye": {
     "criteria": {
       "has_lapis": "2026-03-18 20:10:07 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/paper": {
+    "criteria": {
+      "has_reeds": "2026-03-20 12:31:43 +0000"
     },
     "done": true
   },
@@ -988,6 +1050,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/building_blocks/glowstone": {
+    "criteria": {
+      "has_glowstone_dust": "2026-03-20 14:54:21 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/combat/golden_helmet": {
     "criteria": {
       "has_gold_ingot": "2026-03-19 12:56:18 +0000"
@@ -1054,6 +1122,12 @@
     },
     "done": true
   },
+  "minecraft:story/form_obsidian": {
+    "criteria": {
+      "obsidian": "2026-03-20 12:40:34 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/redstone/noteblock": {
     "criteria": {
       "has_redstone": "2026-03-19 16:19:16 +0000"
@@ -1106,8 +1180,14 @@
     "criteria": {
       "forest": "2026-03-18 20:02:21 +0000",
       "swampland": "2026-03-18 20:05:01 +0000",
+      "birch_forest": "2026-03-20 14:57:07 +0000",
+      "extreme_hills_with_trees": "2026-03-20 12:40:45 +0000",
       "forest_hills": "2026-03-18 20:16:48 +0000",
       "plains": "2026-03-18 14:59:22 +0000",
+      "taiga": "2026-03-20 12:44:23 +0000",
+      "taiga_hills": "2026-03-20 12:43:43 +0000",
+      "extreme_hills": "2026-03-20 12:39:09 +0000",
+      "roofed_forest": "2026-03-20 12:28:31 +0000",
       "river": "2026-03-19 16:22:19 +0000"
     },
     "done": false

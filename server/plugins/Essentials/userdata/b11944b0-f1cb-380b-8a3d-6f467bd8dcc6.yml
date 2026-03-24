@@ -11,31 +11,31 @@ powertoolsenabled: true
 accepting-pay: true
 baltop-exempt: false
 timestamps:
-  lastteleport: 1773677037866
+  lastteleport: 1774011091627
   lastheal: 0
   mute: 0
   jail: 0
   onlinejail: 0
-  logout: 1773677065255
-  login: 1773676464382
+  logout: 1774022612112
+  login: 1774022267518
 money: '0'
 lastlocation:
   world: 62c7a8e9-12fe-4f25-bc80-c44a88e5dbca
   world-name: world
-  x: -118.30000001192093
-  y: 70.0
-  z: 246.36061104601887
-  yaw: 87.15151977539062
-  pitch: 17.849992752075195
+  x: 250.89486862188244
+  y: 64.0
+  z: 257.097424560552
+  yaw: 49.7996826171875
+  pitch: 29.100021362304688
 last-account-name: aarush
 logoutlocation:
   world: 62c7a8e9-12fe-4f25-bc80-c44a88e5dbca
   world-name: world
-  x: -145.86398850608944
-  y: 70.0
-  z: 268.59175059875366
-  yaw: 221.70001220703125
-  pitch: 28.650005340576172
+  x: -980.4212991942873
+  y: 76.0
+  z: -365.1055052371607
+  yaw: 198.54986572265625
+  pitch: 30.149988174438477
 homes:
   home:
     world: 62c7a8e9-12fe-4f25-bc80-c44a88e5dbca

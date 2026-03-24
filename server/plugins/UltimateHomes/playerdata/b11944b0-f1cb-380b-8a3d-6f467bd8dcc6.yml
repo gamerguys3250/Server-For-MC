@@ -1,0 +1,18 @@
+player:
+  info:
+    lastSeenAs: aarush
+homes:
+  tep:
+    x: -145
+    y: 70
+    z: 268
+    yaw: 26.796875
+    pitch: 23.699896
+    world: world
+  village2:
+    x: -983
+    y: 74
+    z: -366
+    yaw: 193.194
+    pitch: 5.400029
+    world: world

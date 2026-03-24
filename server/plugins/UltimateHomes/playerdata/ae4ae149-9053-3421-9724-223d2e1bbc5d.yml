@@ -17,9 +17,9 @@ homes:
     pitch: 6.000034
     world: world_nether
   nether:
-    x: 328
-    y: 69
-    z: -413
-    yaw: -255.7483
-    pitch: 22.050049
+    x: 22
+    y: 34
+    z: 71
+    yaw: -190.95056
+    pitch: 5.850025
     world: world_nether

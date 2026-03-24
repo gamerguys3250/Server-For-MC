@@ -9,24 +9,66 @@ homes:
     yaw: -257.4522
     pitch: 17.107027
     world: world
-  nether:
-    x: 153
-    y: 59
-    z: 20
-    yaw: 345.18372
-    pitch: -6.3338532
-    world: world_nether
-  nether2:
-    x: 127
-    y: 49
-    z: -185
-    yaw: 260.77173
-    pitch: 27.182539
-    world: world_nether
+  darkoak:
+    x: -376
+    y: 73
+    z: 360
+    yaw: -159.92801
+    pitch: -2.015776
+    world: world
+  village:
+    x: -982
+    y: 74
+    z: -366
+    yaw: 234.7
+    pitch: 25.549997
+    world: world
   mine:
-    x: -160
+    x: -119
     y: 14
-    z: 278
-    yaw: -26.659922
-    pitch: 27.6157
+    z: 326
+    yaw: -179.58533
+    pitch: 3.1248384
+    world: world
+  carrots:
+    x: -18
+    y: 66
+    z: 349
+    yaw: 357.4607
+    pitch: 28.744234
+    world: world
+  slime:
+    x: -183
+    y: 64
+    z: 488
+    yaw: -38.40984
+    pitch: 39.41706
+    world: world
+  mob:
+    x: 203
+    y: 25
+    z: 242
+    yaw: -179.35144
+    pitch: 30.780857
+    world: world
+  webs:
+    x: 205
+    y: 28
+    z: 186
+    yaw: -166.33691
+    pitch: 28.313467
+    world: world
+  nether:
+    x: 29
+    y: 38
+    z: 318
+    yaw: 0.09812465
+    pitch: 69.89292
+    world: world_nether
+  village3:
+    x: 351
+    y: 63
+    z: 279
+    yaw: -166.84741
+    pitch: 29.547213
     world: world

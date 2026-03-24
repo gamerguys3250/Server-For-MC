@@ -1,4 +1,18 @@
 player:
   info:
     lastSeenAs: NJKITENSw
-homes: {}
+homes:
+  home:
+    x: -86
+    y: 73
+    z: 232
+    yaw: 206.09628
+    pitch: 26.825638
+    world: world
+  old:
+    x: -65
+    y: 71
+    z: 222
+    yaw: 64.8501
+    pitch: 5.1499867
+    world: world

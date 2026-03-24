@@ -9,3 +9,10 @@ homes:
     yaw: 175.34772
     pitch: 89.85
     world: world
+  farm:
+    x: -114
+    y: 69
+    z: 176
+    yaw: -20.849487
+    pitch: 25.349895
+    world: world
