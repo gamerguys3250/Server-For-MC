@@ -11,31 +11,31 @@ powertoolsenabled: true
 accepting-pay: true
 baltop-exempt: false
 timestamps:
-  lastteleport: 1774021399343
+  lastteleport: 1774532233873
   lastheal: 0
   mute: 0
   jail: 0
   onlinejail: 0
-  logout: 1774279876912
-  login: 1774279861229
+  logout: 1774537426533
+  login: 1774536132308
 money: '0'
 last-account-name: CHICKENJOCKEYaAA
 lastlocation:
   world: 62c7a8e9-12fe-4f25-bc80-c44a88e5dbca
   world-name: world
-  x: -74.90104614284601
-  y: 70.0
-  z: 174.049815616232
-  yaw: 20.700023651123047
-  pitch: 25.350013732910156
+  x: -85.46749401739508
+  y: 73.79673560066871
+  z: 232.6948055823886
+  yaw: 64.99988555908203
+  pitch: 25.999990463256836
 logoutlocation:
   world: 62c7a8e9-12fe-4f25-bc80-c44a88e5dbca
   world-name: world
-  x: -32.765272715071326
-  y: 72.0
-  z: 255.54717796706794
-  yaw: 99.50271606445312
-  pitch: -71.69998931884766
+  x: -35.98206321445808
+  y: 71.0
+  z: 250.69999998807907
+  yaw: 180.8019561767578
+  pitch: 17.250022888183594
 homes:
   home:
     world: 62c7a8e9-12fe-4f25-bc80-c44a88e5dbca

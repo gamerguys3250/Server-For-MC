@@ -11,13 +11,13 @@ powertoolsenabled: true
 accepting-pay: true
 baltop-exempt: false
 timestamps:
-  lastteleport: 1774268972573
+  lastteleport: 1774446848300
   lastheal: 0
   mute: 0
   jail: 0
   onlinejail: 0
-  logout: 1774269444664
-  login: 1774267248345
+  logout: 1774449070118
+  login: 1774448958573
 money: '0'
 last-account-name: LunaFox1122
 lastlocation:
@@ -26,16 +26,16 @@ lastlocation:
   x: -76.0
   y: 70.0
   z: 171.0
-  yaw: -103.20000457763672
-  pitch: -5.849999904632568
+  yaw: 7.349999904632568
+  pitch: -4.650002479553223
 logoutlocation:
   world: 62c7a8e9-12fe-4f25-bc80-c44a88e5dbca
   world-name: world
-  x: -120.94271759825371
+  x: -121.76249998807907
   y: 5.0
-  z: 107.42335983465786
-  yaw: 180.24920654296875
-  pitch: 33.89997482299805
+  z: 108.33178565250897
+  yaw: 93.70001220703125
+  pitch: 54.95002365112305
 homes:
   home:
     world: 62c7a8e9-12fe-4f25-bc80-c44a88e5dbca

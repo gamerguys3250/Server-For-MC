@@ -23,3 +23,38 @@ homes:
     yaw: -190.95056
     pitch: 5.850025
     world: world_nether
+  trap:
+    x: -12
+    y: 69
+    z: 229
+    yaw: 142.14055
+    pitch: 12.012779
+    world: world
+  fortress:
+    x: -220
+    y: 52
+    z: -594
+    yaw: 121.49977
+    pitch: 16.2
+    world: world_nether
+  blaze:
+    x: -359
+    y: 62
+    z: -670
+    yaw: -23.997696
+    pitch: 4.6500077
+    world: world_nether
+  xpfarm:
+    x: 201
+    y: 14
+    z: 250
+    yaw: 147.60016
+    pitch: -7.949971
+    world: world
+  mine:
+    x: 190
+    y: 8
+    z: -28
+    yaw: 84.45117
+    pitch: 37.65
+    world: world

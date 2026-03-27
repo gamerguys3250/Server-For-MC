@@ -1,4 +1,11 @@
 player:
   info:
     lastSeenAs: Agnet008
-homes: {}
+homes:
+  home:
+    x: -2
+    y: 54
+    z: 131
+    yaw: 351.7493
+    pitch: 39.749992
+    world: world

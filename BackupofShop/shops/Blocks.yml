@@ -1,0 +1,192 @@
+pages:
+  page1:
+    items:
+      '1':
+        material: BOOKSHELF
+        buy: 119
+      '2':
+        material: HAY_BLOCK
+        buy: 47
+      '3':
+        material: MAGMA_BLOCK
+        buy: 34
+      '4':
+        material: PACKED_ICE
+        buy: 14
+      '5':
+        material: SLIME_BLOCK
+        buy: 47
+      '6':
+        material: SNOW_BLOCK
+        buy: 13
+      '7':
+        material: SOUL_SAND
+        buy: 10
+      '8':
+        material: STONE
+        buy: 5
+      '9':
+        material: TNT
+        buy: 107
+      '10':
+        material: GLOWSTONE
+        buy: 29
+      '11':
+        material: ANDESITE
+        buy: 5
+      '12':
+        material: POLISHED_ANDESITE
+        buy: 5
+      '13':
+        material: BRICK_SLAB
+        buy: 49
+      '14':
+        material: BRICK_STAIRS
+        buy: 97
+      '15':
+        material: BRICKS
+        buy: 93
+      '16':
+        material: COBBLESTONE
+        buy: 5
+      '17':
+        material: MOSSY_COBBLESTONE
+        buy: 8
+      '18':
+        material: BLACK_CONCRETE
+        buy: 8
+      '19':
+        material: BLUE_CONCRETE
+        buy: 10
+      '20':
+        material: BROWN_CONCRETE
+        buy: 9
+      '21':
+        material: CYAN_CONCRETE
+        buy: 8
+      '22':
+        material: GRAY_CONCRETE
+        buy: 8
+      '23':
+        material: GREEN_CONCRETE
+        buy: 8
+      '24':
+        material: LIGHT_BLUE_CONCRETE
+        buy: 8
+      '25':
+        material: LIGHT_GRAY_CONCRETE
+        buy: 8
+      '26':
+        material: LIME_CONCRETE
+        buy: 31
+      '27':
+        material: MAGENTA_CONCRETE
+        buy: 31
+      '28':
+        material: ORANGE_CONCRETE
+        buy: 31
+      '29':
+        material: PINK_CONCRETE
+        buy: 31
+      '30':
+        material: PURPLE_CONCRETE
+        buy: 31
+      '31':
+        material: RED_CONCRETE
+        buy: 8
+      '32':
+        material: WHITE_CONCRETE
+        buy: 8
+      '33':
+        material: YELLOW_CONCRETE
+        buy: 8
+      '34':
+        material: DIORITE
+        buy: 5
+      '35':
+        material: POLISHED_DIORITE
+        buy: 5
+      '36':
+        material: CLAY
+        buy: 21
+      '37':
+        material: DIRT
+        buy: 3
+      '38':
+        material: GRASS_BLOCK
+        buy: 8
+      '39':
+        material: GRAVEL
+        buy: 8
+      '40':
+        material: GLASS
+        buy: 6
+
+  page2:
+    items:
+      '41':
+        material: GLASS_PANE
+        buy: 5
+      '42':
+        material: GRANITE
+        buy: 5
+      '43':
+        material: POLISHED_GRANITE
+        buy: 5
+      '44':
+        material: NETHERRACK
+        buy: 5
+      '45':
+        material: NETHER_BRICK_SLAB
+        buy: 5
+      '46':
+        material: NETHER_BRICK_STAIRS
+        buy: 5
+      '47':
+        material: NETHER_BRICKS
+        buy: 5
+      '48':
+        material: RED_NETHER_BRICKS
+        buy: 8
+      '49':
+        material: RED_SAND
+        buy: 8
+      '50':
+        material: SAND
+        buy: 6
+      '51':
+        material: SANDSTONE
+        buy: 12
+      '52':
+        material: SANDSTONE_SLAB
+        buy: 6
+      '53':
+        material: SANDSTONE_STAIRS
+        buy: 13
+      '54':
+        material: RED_SANDSTONE
+        buy: 34
+      '55':
+        material: RED_SANDSTONE_SLAB
+        buy: 18
+      '56':
+        material: RED_SANDSTONE_STAIRS
+        buy: 35
+      '57':
+        material: SMOOTH_RED_SANDSTONE
+        buy: 35
+      '58':
+        material: STONE_BRICK_SLAB
+        buy: 5
+      '59':
+        material: STONE_BRICK_STAIRS
+        buy: 5
+      '60':
+        material: STONE_BRICKS
+        buy: 5
+      '61':
+        material: MOSSY_STONE_BRICKS
+        buy: 8
+      '62':
+        material: TERRACOTTA
+        buy: 22

@@ -11,28 +11,28 @@ powertoolsenabled: true
 accepting-pay: true
 baltop-exempt: false
 timestamps:
-  lastteleport: 0
+  lastteleport: 1774370768893
   lastheal: 0
   mute: 0
   jail: 0
   onlinejail: 0
-  logout: 1774282411626
-  login: 1774281910582
+  logout: 1774372941465
+  login: 1774372247986
 money: '0'
 last-account-name: Agnet008
 lastlocation:
   world: 62c7a8e9-12fe-4f25-bc80-c44a88e5dbca
   world-name: world
-  x: -68.5
-  y: 70.0
-  z: 171.5
-  yaw: 0.054049521684646606
-  pitch: 0.0
+  x: -2.3715459962042864
+  y: 64.0
+  z: 124.45646190312013
+  yaw: 91.35015106201172
+  pitch: -21.899999618530273
 logoutlocation:
   world: 62c7a8e9-12fe-4f25-bc80-c44a88e5dbca
   world-name: world
-  x: -34.450446322497115
-  y: 64.0
-  z: 174.5332901351365
-  yaw: 249.89666748046875
-  pitch: -75.75003051757812
+  x: -2.300000011920929
+  y: 55.0
+  z: 134.54284733737825
+  yaw: 136.64987182617188
+  pitch: 31.350013732910156

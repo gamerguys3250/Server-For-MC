@@ -16,8 +16,8 @@ timestamps:
   mute: 0
   jail: 0
   onlinejail: 0
-  logout: 1774279686019
-  login: 1774278925522
+  logout: 1774537424813
+  login: 1774537146086
 money: '3431.28'
 last-account-name: Jayden_Angulo
 lastlocation:
@@ -31,8 +31,8 @@ lastlocation:
 logoutlocation:
   world: 62c7a8e9-12fe-4f25-bc80-c44a88e5dbca
   world-name: world
-  x: -39.67736172084937
+  x: -35.93522273750672
   y: 71.0
-  z: 253.84555649847874
-  yaw: -82.8004150390625
-  pitch: 50.40005111694336
+  z: 250.69999998807913
+  yaw: 262.65093994140625
+  pitch: 39.299922943115234

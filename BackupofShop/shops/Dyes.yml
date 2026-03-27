@@ -1,0 +1,54 @@
+pages:
+  page1:
+    items:
+      '1':
+        material: CYAN_DYE
+        buy: 5
+      '2':
+        material: GRAY_DYE
+        buy: 5
+      '3':
+        material: GREEN_DYE
+        buy: 5
+      '4':
+        material: LIGHT_BLUE_DYE
+        buy: 5
+      '5':
+        material: LIGHT_GRAY_DYE
+        buy: 5
+      '6':
+        material: LIME_DYE
+        buy: 6
+      '7':
+        material: MAGENTA_DYE
+        buy: 5
+      '8':
+        material: ORANGE_DYE
+        buy: 5
+      '9':
+        material: PINK_DYE
+        buy: 5
+      '10':
+        material: PURPLE_DYE
+        buy: 5
+      '11':
+        material: RED_DYE
+        buy: 5
+      '12':
+        material: YELLOW_DYE
+        buy: 5
+      '13':
+        material: AZURE_BLUET
+        buy: 5
+      '14':
+        material: BLUE_ORCHID
+        buy: 5
+      '15':
+        material: RED_TULIP
+        buy: 5
+      '16':
+        material: SUNFLOWER
+        buy: 5
+      '17':
+        material: INK_SAC
+        buy: 5

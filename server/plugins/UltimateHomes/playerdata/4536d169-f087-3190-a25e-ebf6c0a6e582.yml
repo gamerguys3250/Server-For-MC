@@ -16,3 +16,10 @@ homes:
     yaw: -20.849487
     pitch: 25.349895
     world: world
+  crossroads:
+    x: -121
+    y: 5
+    z: 107
+    yaw: -164.8982
+    pitch: 38.10001
+    world: world

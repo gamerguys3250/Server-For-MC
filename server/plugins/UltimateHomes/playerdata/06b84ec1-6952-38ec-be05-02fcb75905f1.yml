@@ -16,3 +16,17 @@ homes:
     yaw: 64.8501
     pitch: 5.1499867
     world: world
+  new:
+    x: -851
+    y: 90
+    z: 509
+    yaw: -322.38113
+    pitch: 8.999968
+    world: world
+  newer:
+    x: -795
+    y: 63
+    z: 483
+    yaw: -140.9501
+    pitch: 7.849962
+    world: world

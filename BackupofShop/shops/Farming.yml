@@ -1,0 +1,63 @@
+pages:
+  page1:
+    items:
+      '1':
+        material: BEETROOT_SEEDS
+        buy: 5
+      '2':
+        material: BROWN_MUSHROOM
+        buy: 5
+      '3':
+        material: CACTUS
+        buy: 5
+      '4':
+        material: CARROT
+        buy: 5
+      '5':
+        material: CHORUS_FLOWER
+        buy: 5
+      '6':
+        material: CHORUS_FRUIT
+        buy: 5
+      '7':
+        material: COCOA_BEANS
+        buy: 6
+      '8':
+        material: EGG
+        buy: 5
+      '9':
+        material: LEATHER
+        buy: 34
+      '10':
+        material: MELON
+        buy: 9
+      '11':
+        material: MELON_SEEDS
+        buy: 5
+      '12':
+        material: MELON_SLICE
+        buy: 5
+      '13':
+        material: NETHER_WART
+        buy: 5
+      '14':
+        material: POTATO
+        buy: 5
+      '15':
+        material: PUMPKIN
+        buy: 5
+      '16':
+        material: PUMPKIN_SEEDS
+        buy: 5
+      '17':
+        material: RED_MUSHROOM
+        buy: 5
+      '18':
+        material: SUGAR_CANE
+        buy: 5
+      '19':
+        material: WHEAT
+        buy: 5
+      '20':
+        material: WHEAT_SEEDS
+        buy: 5

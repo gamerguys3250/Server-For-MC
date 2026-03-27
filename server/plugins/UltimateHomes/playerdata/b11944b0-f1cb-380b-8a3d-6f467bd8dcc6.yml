@@ -2,17 +2,45 @@ player:
   info:
     lastSeenAs: aarush
 homes:
-  tep:
-    x: -145
-    y: 70
-    z: 268
-    yaw: 26.796875
-    pitch: 23.699896
-    world: world
   village2:
     x: -983
     y: 74
     z: -366
     yaw: 193.194
     pitch: 5.400029
+    world: world
+  mine:
+    x: -272
+    y: 12
+    z: 268
+    yaw: 122.249954
+    pitch: 35.699963
+    world: world
+  spider:
+    x: -274
+    y: 11
+    z: 308
+    yaw: 202.10632
+    pitch: 27.90002
+    world: world
+  nether:
+    x: -217
+    y: 53
+    z: -593
+    yaw: 147.0
+    pitch: 6.0
+    world: world_nether
+  xp:
+    x: 199
+    y: 14
+    z: 249
+    yaw: -255.30035
+    pitch: 13.79998
+    world: world
+  main:
+    x: -144
+    y: 73
+    z: 237
+    yaw: 183.4997
+    pitch: 24.499994
     world: world
