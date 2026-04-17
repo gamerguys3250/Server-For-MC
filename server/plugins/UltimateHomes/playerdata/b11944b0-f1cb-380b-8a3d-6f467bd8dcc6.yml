@@ -44,3 +44,24 @@ homes:
     yaw: 183.4997
     pitch: 24.499994
     world: world
+  creeper:
+    x: 1411
+    y: 190
+    z: 820
+    yaw: -61.65
+    pitch: 90.0
+    world: world
+  end:
+    x: 6
+    y: 63
+    z: -13
+    yaw: 307.49994
+    pitch: 23.699965
+    world: world_the_end
+  enderman:
+    x: 87
+    y: 2
+    z: 256
+    yaw: 18.649998
+    pitch: 23.750011
+    world: world_the_end

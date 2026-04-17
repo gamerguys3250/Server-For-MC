@@ -1,0 +1,38 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 0:0:0:0:0:0:0:1%0
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1774806887362
+  login: 1774806880103
+money: '0'
+last-account-name: stein
+lastlocation:
+  world: 62c7a8e9-12fe-4f25-bc80-c44a88e5dbca
+  world-name: world
+  x: -67.5
+  y: 70.0
+  z: 177.5
+  yaw: 6.089012622833252
+  pitch: 0.0
+logoutlocation:
+  world: 62c7a8e9-12fe-4f25-bc80-c44a88e5dbca
+  world-name: world
+  x: -75.5
+  y: 70.0
+  z: 171.5
+  yaw: 2.3646512031555176
+  pitch: 5.037734031677246

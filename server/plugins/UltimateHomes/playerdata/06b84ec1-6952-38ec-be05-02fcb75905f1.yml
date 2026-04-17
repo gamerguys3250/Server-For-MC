@@ -30,3 +30,52 @@ homes:
     yaw: -140.9501
     pitch: 7.849962
     world: world
+  farm:
+    x: 197
+    y: 14
+    z: 250
+    yaw: -93.25113
+    pitch: 19.499994
+    world: world
+  nether:
+    x: 10
+    y: 53
+    z: 81
+    yaw: -74.351166
+    pitch: 28.499985
+    world: world_nether
+  end:
+    x: -608
+    y: 60
+    z: 3908
+    yaw: 253.1923
+    pitch: 9.149952
+    world: world_the_end
+  village:
+    x: -431
+    y: 70
+    z: -188
+    yaw: -254.9479
+    pitch: 17.149967
+    world: world
+  creeper:
+    x: 1308
+    y: 64
+    z: -127
+    yaw: -39.25014
+    pitch: 10.549981
+    world: world
+  ethan:
+    x: 1394
+    y: 63
+    z: 806
+    yaw: 330.0492
+    pitch: 15.800027
+    world: world
+  end2:
+    x: 3
+    y: 61
+    z: 4
+    yaw: 27.84967
+    pitch: 24.299978
+    world: world_the_end

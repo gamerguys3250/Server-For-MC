@@ -3,9 +3,23 @@ player:
     lastSeenAs: Not_Him51
 homes:
   home:
-    x: -96
-    y: 72
-    z: 248
-    yaw: -65.55008
-    pitch: 69.750015
+    x: -145
+    y: 70
+    z: 268
+    yaw: 195.75005
+    pitch: 28.800001
+    world: world
+  exp:
+    x: 200
+    y: 14
+    z: 250
+    yaw: -314.20013
+    pitch: 28.849964
+    world: world
+  xp:
+    x: 200
+    y: 14
+    z: 251
+    yaw: -165.55
+    pitch: 22.4
     world: world

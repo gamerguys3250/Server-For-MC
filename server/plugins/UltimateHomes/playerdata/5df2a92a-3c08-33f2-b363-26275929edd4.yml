@@ -1,4 +1,11 @@
 player:
   info:
     lastSeenAs: artemiswar15
-homes: {}
+homes:
+  creeper:
+    x: 1408
+    y: 190
+    z: 819
+    yaw: -263.05002
+    pitch: 49.15
+    world: world

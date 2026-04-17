@@ -287,6 +287,7 @@
       "cooked_mutton": "2026-03-18 20:25:24 +0000",
       "cooked_beef": "2026-03-20 13:06:22 +0000",
       "baked_potato": "2026-03-20 18:00:49 +0000",
+      "bread": "2026-04-02 14:25:55 +0000",
       "golden_carrot": "2026-03-19 18:36:05 +0000",
       "carrot": "2026-03-19 13:59:24 +0000"
     },
@@ -774,6 +775,12 @@
     },
     "done": true
   },
+  "minecraft:story/follow_ender_eye": {
+    "criteria": {
+      "in_stronghold": "2026-04-02 14:24:19 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/decorations/blue_bed_from_white_bed": {
     "criteria": {
       "has_bed": "2026-03-19 12:06:54 +0000"
@@ -840,6 +847,12 @@
     },
     "done": true
   },
+  "minecraft:end/root": {
+    "criteria": {
+      "entered_end": "2026-04-02 14:25:47 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/misc/magenta_dye_from_lapis_ink_bonemeal": {
     "criteria": {
       "has_lapis": "2026-03-18 20:10:07 +0000"
@@ -897,6 +910,12 @@
   "minecraft:recipes/decorations/light_blue_stained_glass_pane": {
     "criteria": {
       "has_glass": "2026-03-19 12:41:58 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/end_bricks": {
+    "criteria": {
+      "has_end_stone": "2026-04-02 14:31:52 +0000"
     },
     "done": true
   },
@@ -1074,6 +1093,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/building_blocks/birch_planks": {
+    "criteria": {
+      "has_log": "2026-04-02 13:08:42 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/misc/bone_meal_from_bone": {
     "criteria": {
       "has_bone": "2026-03-19 11:55:52 +0000"
@@ -1234,6 +1259,12 @@
     },
     "done": true
   },
+  "minecraft:husbandry/plant_seed": {
+    "criteria": {
+      "wheat": "2026-03-31 15:15:50 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/transportation/boat": {
     "criteria": {
       "entered_water": "2026-03-18 20:05:01 +0000"
@@ -1309,6 +1340,12 @@
   "minecraft:recipes/decorations/brown_bed_from_white_bed": {
     "criteria": {
       "has_bed": "2026-03-19 12:06:54 +0000"
+    },
+    "done": true
+  },
+  "minecraft:story/enter_the_end": {
+    "criteria": {
+      "entered_end": "2026-04-02 14:25:47 +0000"
     },
     "done": true
   },

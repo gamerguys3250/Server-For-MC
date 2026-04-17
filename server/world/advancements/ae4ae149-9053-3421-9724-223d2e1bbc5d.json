@@ -35,6 +35,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/misc/light_blue_dye_from_blue_orchid": {
+    "criteria": {
+      "has_red_flower": "2026-04-02 14:07:01 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/redstone/observer": {
     "criteria": {
       "has_quartz": "2026-03-19 12:31:37 +0000"
@@ -50,6 +56,12 @@
   "minecraft:recipes/building_blocks/oak_wooden_slab": {
     "criteria": {
       "has_planks": "2026-03-16 13:04:13 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/spruce_door": {
+    "criteria": {
+      "has_planks": "2026-04-15 16:25:42 +0000"
     },
     "done": true
   },
@@ -101,9 +113,21 @@
     },
     "done": true
   },
+  "minecraft:recipes/redstone/spruce_fence_gate": {
+    "criteria": {
+      "has_planks": "2026-04-15 16:25:42 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/combat/leather_helmet": {
     "criteria": {
       "has_leather": "2026-03-19 12:07:06 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/pumpkin_seeds": {
+    "criteria": {
+      "has_pumpkin": "2026-03-31 13:25:36 +0000"
     },
     "done": true
   },
@@ -194,6 +218,12 @@
     },
     "done": true
   },
+  "minecraft:end/elytra": {
+    "criteria": {
+      "elytra": "2026-04-02 15:34:33 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/decorations/black_bed_from_white_bed": {
     "criteria": {
       "has_bed": "2026-03-16 16:46:41 +0000"
@@ -221,6 +251,12 @@
   "minecraft:recipes/combat/diamond_sword": {
     "criteria": {
       "has_diamond": "2026-03-16 13:22:07 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/purpur_stairs": {
+    "criteria": {
+      "has_purpur_block": "2026-04-02 15:34:23 +0000"
     },
     "done": true
   },
@@ -290,6 +326,18 @@
     },
     "done": true
   },
+  "minecraft:recipes/misc/pink_dye_from_red_bonemeal": {
+    "criteria": {
+      "has_red_dye": "2026-04-17 14:46:09 +0000"
+    },
+    "done": true
+  },
+  "minecraft:nether/summon_wither": {
+    "criteria": {
+      "summoned": "2026-04-17 16:45:58 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/building_blocks/gray_wool": {
     "criteria": {
       "has_white_wool": "2026-03-16 13:06:15 +0000"
@@ -305,6 +353,12 @@
   "minecraft:recipes/transportation/detector_rail": {
     "criteria": {
       "has_rail": "2026-03-25 22:13:44 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/dark_oak_planks": {
+    "criteria": {
+      "has_log2": "2026-03-31 13:09:48 +0000"
     },
     "done": true
   },
@@ -334,8 +388,14 @@
   },
   "minecraft:husbandry/balanced_diet": {
     "criteria": {
+      "cooked_mutton": "2026-04-02 14:13:31 +0000",
+      "cooked_beef": "2026-04-14 19:34:49 +0000",
       "baked_potato": "2026-03-19 13:11:57 +0000",
-      "mutton": "2026-03-17 17:36:33 +0000"
+      "apple": "2026-04-01 15:07:20 +0000",
+      "mutton": "2026-03-17 17:36:33 +0000",
+      "golden_carrot": "2026-03-27 15:02:04 +0000",
+      "cooked_chicken": "2026-04-14 20:10:33 +0000",
+      "carrot": "2026-03-27 17:11:56 +0000"
     },
     "done": false
   },
@@ -545,6 +605,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/misc/magenta_dye_from_purple_and_pink": {
+    "criteria": {
+      "has_purple_dye": "2026-04-17 14:45:10 +0000"
+    },
+    "done": true
+  },
   "minecraft:story/obtain_armor": {
     "criteria": {
       "iron_boots": "2026-03-16 15:04:49 +0000",
@@ -590,6 +656,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/misc/beacon": {
+    "criteria": {
+      "has_nether_star": "2026-04-17 16:48:02 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/food/beetroot_soup": {
     "criteria": {
       "has_beetroot": "2026-03-18 19:23:52 +0000"
@@ -611,6 +683,12 @@
   "minecraft:recipes/combat/diamond_leggings": {
     "criteria": {
       "has_diamond": "2026-03-16 13:22:07 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/armor_stand": {
+    "criteria": {
+      "has_stone_slab": "2026-04-15 11:44:09 +0000"
     },
     "done": true
   },
@@ -782,6 +860,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/decorations/spruce_fence": {
+    "criteria": {
+      "has_planks": "2026-04-15 16:25:42 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/tools/diamond_pickaxe": {
     "criteria": {
       "has_diamond": "2026-03-16 13:22:07 +0000"
@@ -806,6 +890,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/combat/spectral_arrow": {
+    "criteria": {
+      "has_glowstone_dust": "2026-04-02 12:44:35 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/tools/diamond_shovel": {
     "criteria": {
       "has_diamond": "2026-03-16 13:22:07 +0000"
@@ -815,11 +905,13 @@
   "minecraft:adventure/kill_all_mobs": {
     "criteria": {
       "zombie_pigman": "2026-03-25 18:00:55 +0000",
+      "shulker": "2026-04-02 15:32:57 +0000",
       "zombie_villager": "2026-03-16 17:02:44 +0000",
       "slime": "2026-03-16 17:02:01 +0000",
       "skeleton": "2026-03-16 15:47:50 +0000",
       "blaze": "2026-03-24 18:01:58 +0000",
       "zombie": "2026-03-16 13:35:36 +0000",
+      "silverfish": "2026-04-02 14:25:03 +0000",
       "witch": "2026-03-26 19:53:43 +0000",
       "spider": "2026-03-16 17:39:22 +0000",
       "creeper": "2026-03-17 17:02:45 +0000",
@@ -836,6 +928,12 @@
   "minecraft:story/enter_the_nether": {
     "criteria": {
       "entered_nether": "2026-03-18 19:42:39 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/end_crystal": {
+    "criteria": {
+      "has_ender_eye": "2026-04-02 14:06:27 +0000"
     },
     "done": true
   },
@@ -881,9 +979,21 @@
     },
     "done": true
   },
+  "minecraft:recipes/decorations/ender_chest": {
+    "criteria": {
+      "has_ender_eye": "2026-04-02 14:06:27 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/misc/light_gray_dye_from_azure_bluet": {
     "criteria": {
       "has_red_flower": "2026-03-17 14:11:48 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/spruce_stairs": {
+    "criteria": {
+      "has_planks": "2026-04-15 16:25:42 +0000"
     },
     "done": true
   },
@@ -902,6 +1012,12 @@
   "minecraft:recipes/redstone/birch_door": {
     "criteria": {
       "has_planks": "2026-03-24 15:18:55 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/gold_ingot_from_nuggets": {
+    "criteria": {
+      "has_at_least_9_gold_nugget": "2026-03-27 14:56:25 +0000"
     },
     "done": true
   },
@@ -941,6 +1057,12 @@
     },
     "done": true
   },
+  "minecraft:story/follow_ender_eye": {
+    "criteria": {
+      "in_stronghold": "2026-04-02 14:21:58 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/decorations/blue_bed_from_white_bed": {
     "criteria": {
       "has_bed": "2026-03-16 16:46:41 +0000"
@@ -950,6 +1072,12 @@
   "minecraft:recipes/decorations/birch_fence": {
     "criteria": {
       "has_planks": "2026-03-24 15:18:55 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/brick_block": {
+    "criteria": {
+      "has_brick": "2026-04-01 15:53:02 +0000"
     },
     "done": true
   },
@@ -1013,6 +1141,12 @@
     },
     "done": true
   },
+  "minecraft:end/root": {
+    "criteria": {
+      "entered_end": "2026-04-02 14:25:45 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/misc/magenta_dye_from_lapis_ink_bonemeal": {
     "criteria": {
       "has_lapis": "2026-03-16 13:38:31 +0000"
@@ -1064,6 +1198,18 @@
   "minecraft:nether/find_fortress": {
     "criteria": {
       "fortress": "2026-03-24 17:59:54 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/light_gray_dye_from_gray_bonemeal": {
+    "criteria": {
+      "has_gray_dye": "2026-04-17 14:45:21 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/end_bricks": {
+    "criteria": {
+      "has_end_stone": "2026-04-02 14:25:56 +0000"
     },
     "done": true
   },
@@ -1148,6 +1294,12 @@
   "minecraft:recipes/redstone/light_weighted_pressure_plate": {
     "criteria": {
       "has_gold_ingot": "2026-03-16 15:45:57 +0000"
+    },
+    "done": true
+  },
+  "minecraft:story/deflect_arrow": {
+    "criteria": {
+      "deflected_projectile": "2026-03-30 14:00:40 +0000"
     },
     "done": true
   },
@@ -1241,6 +1393,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/building_blocks/glowstone": {
+    "criteria": {
+      "has_glowstone_dust": "2026-04-02 12:44:35 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/combat/golden_helmet": {
     "criteria": {
       "has_gold_ingot": "2026-03-16 15:45:57 +0000"
@@ -1313,6 +1471,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/building_blocks/spruce_wooden_slab": {
+    "criteria": {
+      "has_planks": "2026-04-15 16:25:42 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/redstone/birch_fence_gate": {
     "criteria": {
       "has_planks": "2026-03-24 15:18:55 +0000"
@@ -1328,6 +1492,12 @@
   "minecraft:recipes/redstone/stone_button": {
     "criteria": {
       "has_stone": "2026-03-18 19:39:06 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/slime_ball": {
+    "criteria": {
+      "has_slime": "2026-04-16 14:42:41 +0000"
     },
     "done": true
   },
@@ -1358,6 +1528,12 @@
   "minecraft:story/form_obsidian": {
     "criteria": {
       "obsidian": "2026-03-23 14:56:32 +0000"
+    },
+    "done": true
+  },
+  "minecraft:end/find_end_city": {
+    "criteria": {
+      "in_city": "2026-04-02 15:32:58 +0000"
     },
     "done": true
   },
@@ -1394,6 +1570,12 @@
   "minecraft:recipes/combat/leather_chestplate": {
     "criteria": {
       "has_leather": "2026-03-19 12:07:06 +0000"
+    },
+    "done": true
+  },
+  "minecraft:end/enter_end_gateway": {
+    "criteria": {
+      "entered_end_gateway": "2026-04-02 15:27:03 +0000"
     },
     "done": true
   },
@@ -1447,17 +1629,31 @@
   },
   "minecraft:adventure/adventuring_time": {
     "criteria": {
+      "ice_flats": "2026-04-17 15:24:17 +0000",
+      "frozen_river": "2026-04-17 15:23:31 +0000",
       "forest": "2026-03-16 13:02:35 +0000",
       "swampland": "2026-03-16 13:03:09 +0000",
       "birch_forest": "2026-03-16 13:09:06 +0000",
+      "deep_ocean": "2026-04-15 13:14:06 +0000",
+      "beaches": "2026-04-17 15:19:54 +0000",
+      "extreme_hills_with_trees": "2026-04-02 14:17:14 +0000",
+      "desert_hills": "2026-04-17 15:19:43 +0000",
       "mesa": "2026-03-24 17:24:26 +0000",
       "forest_hills": "2026-03-16 13:08:00 +0000",
       "plains": "2026-03-16 13:02:03 +0000",
       "savanna": "2026-03-24 17:55:22 +0000",
+      "jungle_edge": "2026-04-17 15:28:16 +0000",
+      "jungle_hills": "2026-04-17 15:30:51 +0000",
+      "savanna_rock": "2026-03-27 14:57:54 +0000",
+      "ice_mountains": "2026-04-17 15:24:21 +0000",
+      "taiga": "2026-04-17 15:27:31 +0000",
       "birch_forest_hills": "2026-03-16 13:10:25 +0000",
       "ocean": "2026-03-24 17:24:40 +0000",
       "extreme_hills": "2026-03-26 20:18:32 +0000",
+      "roofed_forest": "2026-03-31 12:21:10 +0000",
+      "cold_beach": "2026-04-17 15:23:30 +0000",
       "river": "2026-03-16 13:05:17 +0000",
+      "jungle": "2026-04-17 15:31:01 +0000",
       "desert": "2026-03-24 17:55:28 +0000"
     },
     "done": false
@@ -1486,9 +1682,21 @@
     },
     "done": true
   },
+  "minecraft:recipes/building_blocks/purpur_slab": {
+    "criteria": {
+      "has_purpur_block": "2026-04-02 15:34:23 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/decorations/nether_brick_fence": {
     "criteria": {
       "has_nether_brick": "2026-03-24 17:59:53 +0000"
+    },
+    "done": true
+  },
+  "minecraft:nether/brew_potion": {
+    "criteria": {
+      "potion": "2026-04-02 15:34:43 +0000"
     },
     "done": true
   },
@@ -1570,6 +1778,12 @@
     },
     "done": true
   },
+  "minecraft:adventure/shoot_arrow": {
+    "criteria": {
+      "shot_arrow": "2026-03-27 17:25:03 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/building_blocks/birch_stairs": {
     "criteria": {
       "has_planks": "2026-03-24 15:18:55 +0000"
@@ -1579,6 +1793,12 @@
   "minecraft:recipes/decorations/brown_carpet": {
     "criteria": {
       "has_brown_wool": "2026-03-16 13:08:18 +0000"
+    },
+    "done": true
+  },
+  "minecraft:end/dragon_egg": {
+    "criteria": {
+      "dragon_egg": "2026-04-02 15:22:23 +0000"
     },
     "done": true
   },
@@ -1612,9 +1832,33 @@
     },
     "done": true
   },
+  "minecraft:recipes/food/pumpkin_pie": {
+    "criteria": {
+      "has_pumpkin": "2026-03-31 13:25:36 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/purpur_pillar": {
+    "criteria": {
+      "has_purpur_block": "2026-04-02 15:34:23 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/building_blocks/pink_wool": {
     "criteria": {
       "has_white_wool": "2026-03-16 13:06:15 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/flower_pot": {
+    "criteria": {
+      "has_brick": "2026-04-01 15:53:02 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/purple_shulker_box": {
+    "criteria": {
+      "has_shulker_shell": "2026-04-02 15:33:03 +0000"
     },
     "done": true
   },
@@ -1639,6 +1883,18 @@
   "minecraft:recipes/decorations/yellow_carpet": {
     "criteria": {
       "has_yellow_wool": "2026-03-24 17:12:52 +0000"
+    },
+    "done": true
+  },
+  "minecraft:story/enter_the_end": {
+    "criteria": {
+      "entered_end": "2026-04-02 14:25:45 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/lit_pumpkin": {
+    "criteria": {
+      "has_pumpkin": "2026-03-31 13:25:36 +0000"
     },
     "done": true
   },
@@ -1735,6 +1991,12 @@
   "minecraft:recipes/misc/light_gray_dye_from_oxeye_daisy": {
     "criteria": {
       "has_red_flower": "2026-03-19 14:59:36 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/orange_dye_from_red_yellow": {
+    "criteria": {
+      "has_red_dye": "2026-04-17 14:46:09 +0000"
     },
     "done": true
   },

@@ -2,48 +2,6 @@ player:
   info:
     lastSeenAs: Hqdes
 homes:
-  home:
-    x: -95
-    y: 72
-    z: 250
-    yaw: -257.4522
-    pitch: 17.107027
-    world: world
-  village:
-    x: -982
-    y: 74
-    z: -366
-    yaw: 234.7
-    pitch: 25.549997
-    world: world
-  mine:
-    x: -119
-    y: 14
-    z: 326
-    yaw: -179.58533
-    pitch: 3.1248384
-    world: world
-  slime:
-    x: -183
-    y: 64
-    z: 488
-    yaw: -38.40984
-    pitch: 39.41706
-    world: world
-  trap:
-    x: -12
-    y: 69
-    z: 231
-    yaw: 18.459076
-    pitch: 75.606384
-    world: world
-  fortress:
-    x: -219
-    y: 50
-    z: -640
-    yaw: -253.59735
-    pitch: 1.3837157
-    world: world_nether
   mob:
     x: 201
     y: 14
@@ -51,10 +9,66 @@ homes:
     yaw: 74.24994
     pitch: 18.649984
     world: world
-  blaze:
-    x: 21
-    y: 60
-    z: -656
-    yaw: -2.9507446
-    pitch: 7.3399563
+  home:
+    x: -92
+    y: 72
+    z: 248
+    yaw: -0.1783435
+    pitch: 87.53252
+    world: world
+  spruce:
+    x: -984
+    y: 74
+    z: -366
+    yaw: 105.48633
+    pitch: 24.280321
+    world: world
+  stronghold:
+    x: -1901
+    y: 18
+    z: 1145
+    yaw: -81.135635
+    pitch: 30.23993
+    world: world
+  mine:
+    x: -51
+    y: 11
+    z: 355
+    yaw: -89.89789
+    pitch: 13.405845
+    world: world
+  darkoak:
+    x: -354
+    y: 67
+    z: 352
+    yaw: 105.07276
+    pitch: 14.723922
+    world: world
+  creeper:
+    x: 1406
+    y: 191
+    z: 820
+    yaw: -40.406013
+    pitch: 81.05541
+    world: world
+  enderman:
+    x: 87
+    y: 2
+    z: 254
+    yaw: 1.4022511
+    pitch: 31.800716
+    world: world_the_end
+  end:
+    x: 5
+    y: 62
+    z: -11
+    yaw: 223.5186
+    pitch: 90.0
+    world: world_the_end
+  fort:
+    x: 1176
+    y: 67
+    z: -607
+    yaw: -52.368256
+    pitch: 8.368086
     world: world_nether

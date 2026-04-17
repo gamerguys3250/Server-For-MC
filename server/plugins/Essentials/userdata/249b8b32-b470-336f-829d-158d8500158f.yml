@@ -11,28 +11,28 @@ powertoolsenabled: true
 accepting-pay: true
 baltop-exempt: false
 timestamps:
-  lastteleport: 1774029499336
+  lastteleport: 1776352472699
   lastheal: 0
   mute: 0
   jail: 0
   onlinejail: 0
-  logout: 1774537424813
-  login: 1774537146086
+  logout: 1776353156910
+  login: 1776352223695
 money: '3431.28'
 last-account-name: Jayden_Angulo
 lastlocation:
-  world: 62c7a8e9-12fe-4f25-bc80-c44a88e5dbca
-  world-name: world
-  x: 105.93449623515309
-  y: 67.0
-  z: 40.3766347896529
-  yaw: 113.00538635253906
-  pitch: 16.050065994262695
+  world: 8ef6d5b1-ed9f-45c0-8b6e-da34af4e8c1a
+  world-name: world_the_end
+  x: 86.75352192427789
+  y: -212.56007995586305
+  z: 284.9553694528299
+  yaw: -319.33404541015625
+  pitch: 50.84999084472656
 logoutlocation:
   world: 62c7a8e9-12fe-4f25-bc80-c44a88e5dbca
   world-name: world
-  x: -35.93522273750672
+  x: -33.71356727806125
   y: 71.0
-  z: 250.69999998807913
-  yaw: 262.65093994140625
-  pitch: 39.299922943115234
+  z: 254.48358553368735
+  yaw: 12.6011962890625
+  pitch: -29.55000114440918

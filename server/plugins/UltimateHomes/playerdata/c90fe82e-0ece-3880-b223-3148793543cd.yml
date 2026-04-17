@@ -3,11 +3,11 @@ player:
     lastSeenAs: CHICKENJOCKEYaAA
 homes:
   home:
-    x: -97
+    x: -99
     y: 72
-    z: 236
-    yaw: 98.10112
-    pitch: 23.449972
+    z: 235
+    yaw: -104.449646
+    pitch: 4.299979
     world: world
   nether:
     x: -217
@@ -50,4 +50,60 @@ homes:
     z: 401
     yaw: 267.94794
     pitch: 36.00002
+    world: world
+  ethanshouse:
+    x: -98
+    y: 77
+    z: 245
+    yaw: 346.25137
+    pitch: 46.049995
+    world: world
+  netherfortress2:
+    x: 601
+    y: 37
+    z: 97
+    yaw: 215.3501
+    pitch: 6.3500032
+    world: world_nether
+  blazespawner2:
+    x: 604
+    y: 77
+    z: 76
+    yaw: 303.99792
+    pitch: 19.799992
+    world: world_nether
+  stronghold:
+    x: -1903
+    y: 18
+    z: 1145
+    yaw: 23.550005
+    pitch: 10.349987
+    world: world
+  leaves:
+    x: 87
+    y: 2
+    z: 127
+    yaw: 2.7461524
+    pitch: 14.100016
+    world: world_the_end
+  endleaves:
+    x: 87
+    y: 2
+    z: 277
+    yaw: 37.100403
+    pitch: -6.450003
+    world: world_the_end
+  endermanfarm:
+    x: 89
+    y: 2
+    z: 252
+    yaw: 46.25
+    pitch: 2.300002
+    world: world_the_end
+  creeper:
+    x: 1401
+    y: 64
+    z: 820
+    yaw: 104.399994
+    pitch: 22.799967
     world: world

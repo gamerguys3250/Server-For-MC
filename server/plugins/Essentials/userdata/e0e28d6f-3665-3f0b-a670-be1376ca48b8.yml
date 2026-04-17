@@ -16,8 +16,8 @@ timestamps:
   mute: 0
   jail: 0
   onlinejail: 0
-  logout: 1774268255103
-  login: 1774268249841
+  logout: 1774632342414
+  login: 1774632337825
 money: '0'
 last-account-name: NJKITENSw__
 lastlocation:
@@ -34,5 +34,5 @@ logoutlocation:
   x: -75.50076104528853
   y: 70.0
   z: 171.93022990406405
-  yaw: 0.1499997079372406
-  pitch: 6.000000476837158
+  yaw: 64.05000305175781
+  pitch: 9.000000953674316

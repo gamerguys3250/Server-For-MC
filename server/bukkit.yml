@@ -21,9 +21,9 @@ settings:
   connection-throttle: 4000
   query-plugins: true
   deprecated-verbose: default
-  shutdown-message: Server closed
+  shutdown-message: Server closed (usually closed in blocks 3, 4, 7)
 spawn-limits:
-  monsters: 40
+  monsters: 1000
   animals: 30
   water-animals: 5
   ambient: 15
@@ -32,6 +32,6 @@ chunk-gc:
   load-threshold: 0
 ticks-per:
   animal-spawns: 400
-  monster-spawns: 10
+  monster-spawns: 5
   autosave: 3000
 aliases: now-in-commands.yml

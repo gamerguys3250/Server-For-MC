@@ -23,7 +23,7 @@ Settings:
     CrashClaim: false
   Debugger: false
   PreloadRadius: 5
-  MaxAttempts: 32
+  MaxAttempts: 320
   RtpOnFirstJoin:
     Enabled: false
     World: world

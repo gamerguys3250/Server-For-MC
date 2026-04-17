@@ -9,33 +9,12 @@ homes:
     yaw: 90.29941
     pitch: 2.5500696
     world: world
-  netherroof:
-    x: -1
-    y: 128
-    z: 84
-    yaw: -151.8019
-    pitch: 6.000034
-    world: world_nether
   nether:
     x: 22
     y: 34
     z: 71
     yaw: -190.95056
     pitch: 5.850025
-    world: world_nether
-  trap:
-    x: -12
-    y: 69
-    z: 229
-    yaw: 142.14055
-    pitch: 12.012779
-    world: world
-  fortress:
-    x: -220
-    y: 52
-    z: -594
-    yaw: 121.49977
-    pitch: 16.2
     world: world_nether
   blaze:
     x: -359
@@ -51,10 +30,52 @@ homes:
     yaw: 147.60016
     pitch: -7.949971
     world: world
-  mine:
-    x: 190
-    y: 8
-    z: -28
-    yaw: 84.45117
-    pitch: 37.65
+  city1:
+    x: -1188
+    y: 85
+    z: 2309
+    yaw: 269.08487
+    pitch: 29.100016
+    world: world_the_end
+  city2:
+    x: -1152
+    y: 67
+    z: 3300
+    yaw: -271.20734
+    pitch: 63.000004
+    world: world_the_end
+  city4:
+    x: 4214
+    y: 82
+    z: 3619
+    yaw: 13.988861
+    pitch: 55.200005
+    world: world_the_end
+  creeper:
+    x: 1411
+    y: 190
+    z: 820
+    yaw: -99.50009
+    pitch: 53.549988
+    world: world
+  stronghold:
+    x: -1901
+    y: 18
+    z: 1145
+    yaw: -85.8
+    pitch: 23.400002
+    world: world
+  endermanxp:
+    x: 87
+    y: 2
+    z: 252
+    yaw: 358.5712
+    pitch: 3.1117256
+    world: world_the_end
+  jungle:
+    x: 7775
+    y: 65
+    z: 4727
+    yaw: 313.6632
+    pitch: 16.849916
     world: world

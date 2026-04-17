@@ -1,0 +1,39 @@
+player:
+  info:
+    lastSeenAs: slash2x
+homes:
+  mov:
+    x: 200
+    y: 14
+    z: 250
+    yaw: 283.40002
+    pitch: 13.200003
+    world: world
+  mob:
+    x: 199
+    y: 14
+    z: 251
+    yaw: 272.45007
+    pitch: 14.400017
+    world: world
+  base:
+    x: -96
+    y: 72
+    z: 249
+    yaw: 215.55052
+    pitch: 21.149994
+    world: world
+  end:
+    x: 77
+    y: 59
+    z: -11
+    yaw: 24.590609
+    pitch: 16.088253
+    world: world_the_end
+  farm:
+    x: 87
+    y: 2
+    z: 251
+    yaw: -184.05273
+    pitch: 37.450096
+    world: world_the_end

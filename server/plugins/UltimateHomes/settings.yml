@@ -1,4 +1,4 @@
-default-max-homes: 10
+default-max-homes: 100
 warmup: 3
 messagePrefix: true
 respawnAtHome: true
